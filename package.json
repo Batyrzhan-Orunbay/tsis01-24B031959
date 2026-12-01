@@ -1,0 +1,13 @@
+{
+  "name": "tsis01-personal-site",
+  "private": true,
+  "description": "Build tooling for the personal website in src/ (Tailwind CSS only).",
+  "scripts": {
+    "build:css": "tailwindcss -i tailwind/input.css -o src/css/styles.css --minify",
+    "watch:css": "tailwindcss -i tailwind/input.css -o src/css/styles.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

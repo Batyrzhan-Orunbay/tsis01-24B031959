@@ -1,0 +1,51 @@
+/*
+ * Tailwind source for the personal website.
+ * Build:  npx @tailwindcss/cli -i tailwind/input.css -o src/css/styles.css --minify
+ * Output: src/css/styles.css (committed, uploaded to InfinityFree with the rest of src/)
+ */
+@import "tailwindcss";
+
+/* Only scan the deployable site for class names. */
+@source "../src";
+
+/* ---------- Design tokens ---------- */
+@theme {
+  /* One neutral scale + one accent colour (Swiss red). */
+  --color-paper: #f7f6f2;   /* off-white background */
+  --color-ink: #111111;     /* near-black text */
+  --color-muted: #55534e;   /* secondary text */
+  --color-line: #d6d3cb;    /* 1px hairline rules */
+  --color-accent: #e30613;  /* small details only, never body text */
+
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  /* Uppercase label tracking */
+  --tracking-label: 0.14em;
+}
+
+/* ---------- Self-hosted font (SIL OFL 1.1, see src/assets/fonts/OFL.txt) ---------- */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/Inter-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/Inter-Bold.woff2") format("woff2");
+}
+
+/* ---------- Base ---------- */
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-text-size-adjust: 100%;
+  }
+}
