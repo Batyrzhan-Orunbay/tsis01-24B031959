@@ -21,13 +21,62 @@ const I18N = {
     "nav.privacy": "Құпиялылық",
     "lang.label": "Сайт тілі",
 
+    "intro.label": "Ақпараттық жүйелер · KBTU",
+    "intro.nickname": "Лақап атым — «Batya».",
+    "intro.text": "Мен KBTU-дың Ақпараттық жүйелер мамандығының студентімін. Веб-қосымшалар жасаймын және шағын бизнесімді жүргіземін.",
+    "intro.photoAlt": "Batyrzhan Orunbay үлкен болат көпірдің алдындағы көшеде тұр",
+
     "education.title": "Білімі",
+    "education.universityLabel": "Университет",
+    "education.university": "Қазақстан-Британ техникалық университеті (KBTU)",
+    "education.school": "Ақпараттық технологиялар және инженерия мектебі",
+    "education.majorLabel": "Мамандық",
+    "education.major": "Ақпараттық жүйелер",
+    "education.yearLabel": "Курс / бітіру жылы",
+    "education.year": "TODO",
+    "education.lyceumLabel": "Мектеп",
+    "education.lyceum": "Жаңаөзен «Білім-Инновация» лицейі, Жаңаөзен қ., Маңғыстау облысы",
+
     "subjects.title": "Аяқталған пәндер",
+    "subjects.pp.title": "Бағдарламалау негіздері I және II",
+    "subjects.pp.text": "C++ тілінде есептер шығару және Python мен Pygame арқылы ойындар жасау.",
+    "subjects.ads.title": "Алгоритмдер және деректер құрылымдары",
+    "subjects.ads.text": "Хэш-кестелер, графты аралау, динамикалық бағдарламалау, сұрыптау алгоритмдері.",
+    "subjects.db.title": "Деректер қорлары",
+    "subjects.db.text": "PostgreSQL: JOIN біріктірулері, транзакциялар, индекстер, көріністер (view), триггерлер. Курстық жоба: әуежай дерекқоры.",
+    "subjects.oop.title": "Объектіге бағытталған бағдарламалау және жобалау",
+    "subjects.oop.text": "Кластар, мұрагерлік, полиморфизм, Singleton үлгісі. Курстық жоба: университет порталы.",
+
     "activities.title": "Хобби және жетістіктер",
+    "activities.hobbiesTitle": "Хобби",
+    "activities.cooking": "Тамақ әзірлеу.",
+    "activities.achievementsTitle": "Жетістіктер және сыныптан тыс іс-әрекет",
+    "activities.ftc": "Мектептің робототехника командасы — FIRST Tech Challenge (FTC) жарыстарына қатысу.",
+    "activities.hackathons": "Университеттегі хакатондарға қатысу: TODO (атаулары).",
+
     "projects.title": "Жобалар",
+    "projects.stack": "Технологиялар",
+    "projects.wernher.text": "KBTU студенттеріне арналған әлеуметтік желі: қауымдастықтар («branches»), хэштегтер, атаулар (mentions) және суреттері бар жазбалар, тармақталған пікірлер, дауыс беру, жазылу, бетбелгілер және жеке хабарламалар.",
+    "projects.wernher.link": "Wernher GitHub-та (жаңа қойындыда ашылады)",
+    "projects.pulsegym.text": "Спорт залына жазылу жүйесі: мүшелер жеке жаттығуға жазылады немесе залдарды жалға алып, төлем жасайды; әкімші панелінде жаттықтырушылар, залдар, брондаулар, төлемдер, есептер және аудит журналы.",
+    "projects.pulsegym.role": "Менің рөлім: бірлескен әзірлеуші (contributor), репозиторийдің иесі емеспін.",
+    "projects.pulsegym.link": "PulseGym GitHub-та (жаңа қойындыда ашылады)",
+
     "plans.title": "Болашақ жоспарлар",
+    "plans.text": "Шағын бизнесімді дамыту және ақпараттық жүйелер мен бағдарламалық қамтамасыз етуді әзірлеу саласында маман болып жұмыс істеу.",
+
     "contact.title": "Байланыс",
-    "privacy.title": "Құпиялылық"
+    "contact.text": "Маған электрондық пошта арқылы жазыңыз немесе GitHub-тағы жобаларымды қараңыз.",
+    "contact.emailLabel": "Пошта",
+    "contact.githubLabel": "GitHub",
+    "contact.githubLink": "GitHub профилі (жаңа қойындыда ашылады)",
+
+    "privacy.title": "Құпиялылық",
+    "privacy.published": "Мұнда жарияланған: аты-жөнім, фотосуретім, оқуым, жобаларым, электрондық пошта мекенжайым және GitHub профилім.",
+    "privacy.photo": "Фотосурет менің келісіміммен жарияланған.",
+    "privacy.noTracking": "Сайтта cookie файлдары, аналитика және бақылау құралдары қолданылмайды.",
+    "privacy.storage": "Браузеріңізде тек таңдалған тіл сақталады (localStorage); бұл дерек құрылғыңыздан ешқайда жіберілмейді.",
+    "privacy.fonts": "Қаріптер осы сайттың өзінде орналасқан; бөгде серверлерге сұраулар жіберілмейді."
   },
 
   ru: {
@@ -46,13 +95,62 @@ const I18N = {
     "nav.privacy": "Конфиденциальность",
     "lang.label": "Язык сайта",
 
+    "intro.label": "Информационные системы · KBTU",
+    "intro.nickname": "Можно просто «Batya».",
+    "intro.text": "Я студент KBTU по специальности «Информационные системы». Создаю веб-приложения и веду небольшой бизнес.",
+    "intro.photoAlt": "Batyrzhan Orunbay стоит на улице на фоне большого стального моста",
+
     "education.title": "Образование",
+    "education.universityLabel": "Университет",
+    "education.university": "Казахстанско-Британский технический университет (KBTU)",
+    "education.school": "Школа информационных технологий и инженерии",
+    "education.majorLabel": "Специальность",
+    "education.major": "Информационные системы",
+    "education.yearLabel": "Курс / год выпуска",
+    "education.year": "TODO",
+    "education.lyceumLabel": "Школа",
+    "education.lyceum": "Лицей «Білім-Инновация», г. Жанаозен, Мангистауская область",
+
     "subjects.title": "Пройденные дисциплины",
+    "subjects.pp.title": "Основы программирования I и II",
+    "subjects.pp.text": "Решение задач на C++ и игры на Python с Pygame.",
+    "subjects.ads.title": "Алгоритмы и структуры данных",
+    "subjects.ads.text": "Хеш-таблицы, обход графов, динамическое программирование, алгоритмы сортировки.",
+    "subjects.db.title": "Базы данных",
+    "subjects.db.text": "PostgreSQL: соединения (JOIN), транзакции, индексы, представления, триггеры. Курсовой проект: база данных аэропорта.",
+    "subjects.oop.title": "Объектно-ориентированное программирование и проектирование",
+    "subjects.oop.text": "Классы, наследование, полиморфизм, паттерн Singleton. Курсовой проект: университетский портал.",
+
     "activities.title": "Хобби и достижения",
+    "activities.hobbiesTitle": "Хобби",
+    "activities.cooking": "Кулинария.",
+    "activities.achievementsTitle": "Достижения и внеучебная деятельность",
+    "activities.ftc": "Школьная команда по робототехнике — участие в соревнованиях FIRST Tech Challenge (FTC).",
+    "activities.hackathons": "Участие в университетских хакатонах: TODO (названия).",
+
     "projects.title": "Проекты",
+    "projects.stack": "Технологии",
+    "projects.wernher.text": "Социальная сеть для студентов KBTU: сообщества («branches»), посты с хештегами, упоминаниями и изображениями, древовидные комментарии, голосование, подписки, закладки и личные сообщения.",
+    "projects.wernher.link": "Wernher на GitHub (откроется в новой вкладке)",
+    "projects.pulsegym.text": "Система бронирования спортзала: участники записываются на персональные тренировки или арендуют залы и оплачивают их; в админ-панели — тренеры, залы, бронирования, платежи, отчёты и журнал аудита.",
+    "projects.pulsegym.role": "Моя роль: участник разработки (contributor), не владелец репозитория.",
+    "projects.pulsegym.link": "PulseGym на GitHub (откроется в новой вкладке)",
+
     "plans.title": "Планы на будущее",
+    "plans.text": "Развивать свой небольшой бизнес и работать специалистом в области информационных систем и разработки программного обеспечения.",
+
     "contact.title": "Контакты",
-    "privacy.title": "Конфиденциальность"
+    "contact.text": "Напишите мне на почту или посмотрите мои проекты на GitHub.",
+    "contact.emailLabel": "Почта",
+    "contact.githubLabel": "GitHub",
+    "contact.githubLink": "Профиль на GitHub (откроется в новой вкладке)",
+
+    "privacy.title": "Конфиденциальность",
+    "privacy.published": "Здесь опубликованы: моё имя, фотография, сведения об учёбе, проекты, адрес электронной почты и профиль GitHub.",
+    "privacy.photo": "Фотография опубликована с моего согласия.",
+    "privacy.noTracking": "Сайт не использует cookie, аналитику и отслеживание.",
+    "privacy.storage": "В браузере сохраняется только выбранный язык (localStorage); эти данные не покидают ваше устройство.",
+    "privacy.fonts": "Шрифты размещены на этом сайте; запросы к сторонним серверам не отправляются."
   },
 
   en: {
@@ -71,12 +169,61 @@ const I18N = {
     "nav.privacy": "Privacy",
     "lang.label": "Site language",
 
+    "intro.label": "Information Systems · KBTU",
+    "intro.nickname": "Also known as “Batya”.",
+    "intro.text": "I am an Information Systems student at KBTU. I build web applications and run a small business.",
+    "intro.photoAlt": "Batyrzhan Orunbay standing on a street in front of a large steel bridge",
+
     "education.title": "Education",
+    "education.universityLabel": "University",
+    "education.university": "Kazakh-British Technical University (KBTU)",
+    "education.school": "School of Information Technology and Engineering",
+    "education.majorLabel": "Major",
+    "education.major": "Information Systems",
+    "education.yearLabel": "Year of study / graduation",
+    "education.year": "TODO",
+    "education.lyceumLabel": "High school",
+    "education.lyceum": "Zhanaozen Bilim Innovation Lyceum, Zhanaozen, Mangystau region",
+
     "subjects.title": "Completed subjects",
+    "subjects.pp.title": "Programming Principles I & II",
+    "subjects.pp.text": "C++ problem solving and Python games with Pygame.",
+    "subjects.ads.title": "Algorithms and Data Structures",
+    "subjects.ads.text": "Hash tables, graph traversal, dynamic programming, sorting algorithms.",
+    "subjects.db.title": "Databases",
+    "subjects.db.text": "PostgreSQL: joins, transactions, indexes, views, triggers. Course project: airport database.",
+    "subjects.oop.title": "Object-Oriented Programming and Design",
+    "subjects.oop.text": "Classes, inheritance, polymorphism, the Singleton pattern. Course project: university portal.",
+
     "activities.title": "Hobbies & achievements",
+    "activities.hobbiesTitle": "Hobbies",
+    "activities.cooking": "Cooking.",
+    "activities.achievementsTitle": "Achievements & extracurricular",
+    "activities.ftc": "School robotics team — competed in FIRST Tech Challenge (FTC).",
+    "activities.hackathons": "Took part in university hackathons: TODO (names).",
+
     "projects.title": "Projects",
+    "projects.stack": "Tech stack",
+    "projects.wernher.text": "A social network for KBTU students: communities (“branches”), posts with hashtags, mentions and images, threaded comments, voting, follows, bookmarks and direct messages.",
+    "projects.wernher.link": "Wernher on GitHub (opens in a new tab)",
+    "projects.pulsegym.text": "A gym booking system: members book personal training or rent halls and pay for them; an admin panel for trainers, halls, bookings, payments, reports and an audit log.",
+    "projects.pulsegym.role": "My role: collaborator (contributor, not the owner of the repository).",
+    "projects.pulsegym.link": "PulseGym on GitHub (opens in a new tab)",
+
     "plans.title": "Future plans",
+    "plans.text": "Grow my small business and work as a specialist in information systems and software development.",
+
     "contact.title": "Contact",
-    "privacy.title": "Privacy"
+    "contact.text": "Write to me by email or have a look at my projects on GitHub.",
+    "contact.emailLabel": "Email",
+    "contact.githubLabel": "GitHub",
+    "contact.githubLink": "GitHub profile (opens in a new tab)",
+
+    "privacy.title": "Privacy",
+    "privacy.published": "Published here: my name, photo, studies, projects, email address and GitHub profile.",
+    "privacy.photo": "The photo is published with my consent.",
+    "privacy.noTracking": "This site uses no cookies, no analytics and no tracking.",
+    "privacy.storage": "The only thing saved in your browser is the chosen language (localStorage); it never leaves your device.",
+    "privacy.fonts": "The fonts are served from this site; no requests are made to third-party servers."
   }
 };
