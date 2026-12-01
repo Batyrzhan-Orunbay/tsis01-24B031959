@@ -3,26 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Batyrzhan Orunbay — KBTU, Ақпараттық жүйелер студенті</title>
-  <meta name="description" content="Batyrzhan Orunbay (Batya) жеке сайты: KBTU-дағы білімі, аяқталған пәндер, жобалар және байланыс.">
+  <title data-i18n="meta.title">Batyrzhan Orunbay — KBTU, Ақпараттық жүйелер студенті</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Batyrzhan Orunbay (Batya) жеке сайты: KBTU-дағы білімі, аяқталған пәндер, жобалар және байланыс.">
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-  <a href="#main">Негізгі мазмұнға өту</a>
+  <a href="#main" data-i18n="skip">Негізгі мазмұнға өту</a>
 
   <header>
-    <a href="#top">Batya</a>
-    <nav aria-label="Негізгі мәзір">
+    <a href="#top" data-i18n-attr="aria-label:brand.label" aria-label="Batya — беттің басына">Batya</a>
+    <nav aria-label="Негізгі мәзір" data-i18n-attr="aria-label:nav.label">
       <ul>
-        <li><a href="#education">Білімі</a></li>
-        <li><a href="#subjects">Пәндер</a></li>
-        <li><a href="#activities">Хобби</a></li>
-        <li><a href="#projects">Жобалар</a></li>
-        <li><a href="#plans">Жоспарлар</a></li>
-        <li><a href="#contact">Байланыс</a></li>
-        <li><a href="#privacy">Құпиялылық</a></li>
+        <li><a href="#education" data-i18n="nav.education">Білімі</a></li>
+        <li><a href="#subjects" data-i18n="nav.subjects">Пәндер</a></li>
+        <li><a href="#activities" data-i18n="nav.activities">Хобби</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Жобалар</a></li>
+        <li><a href="#plans" data-i18n="nav.plans">Жоспарлар</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Байланыс</a></li>
+        <li><a href="#privacy" data-i18n="nav.privacy">Құпиялылық</a></li>
       </ul>
     </nav>
+    <div role="group" aria-label="Сайт тілі" data-i18n-attr="aria-label:lang.label">
+      <button type="button" data-lang="kk" data-testid="lang-kk" aria-pressed="true">KK<span lang="kk"> — Қазақша</span></button>
+      <button type="button" data-lang="ru" data-testid="lang-ru" aria-pressed="false">RU<span lang="ru"> — Русский</span></button>
+      <button type="button" data-lang="en" data-testid="lang-en" aria-pressed="false">EN<span lang="en"> — English</span></button>
+    </div>
   </header>
 
   <main id="main" tabindex="-1">
@@ -31,31 +38,31 @@
     </section>
 
     <section id="education" data-section="education" aria-labelledby="education-title">
-      <h2 id="education-title">01 — Білімі</h2>
+      <h2 id="education-title"><span>01</span> — <span data-i18n="education.title">Білімі</span></h2>
     </section>
 
     <section id="subjects" data-section="subjects" aria-labelledby="subjects-title">
-      <h2 id="subjects-title">02 — Аяқталған пәндер</h2>
+      <h2 id="subjects-title"><span>02</span> — <span data-i18n="subjects.title">Аяқталған пәндер</span></h2>
     </section>
 
     <section id="activities" data-section="activities" aria-labelledby="activities-title">
-      <h2 id="activities-title">03 — Хобби және жетістіктер</h2>
+      <h2 id="activities-title"><span>03</span> — <span data-i18n="activities.title">Хобби және жетістіктер</span></h2>
     </section>
 
     <section id="projects" data-section="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">04 — Жобалар</h2>
+      <h2 id="projects-title"><span>04</span> — <span data-i18n="projects.title">Жобалар</span></h2>
     </section>
 
     <section id="plans" data-section="plans" aria-labelledby="plans-title">
-      <h2 id="plans-title">05 — Болашақ жоспарлар</h2>
+      <h2 id="plans-title"><span>05</span> — <span data-i18n="plans.title">Болашақ жоспарлар</span></h2>
     </section>
 
     <section id="contact" data-section="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">06 — Байланыс</h2>
+      <h2 id="contact-title"><span>06</span> — <span data-i18n="contact.title">Байланыс</span></h2>
     </section>
 
     <section id="privacy" data-section="privacy" aria-labelledby="privacy-title">
-      <h2 id="privacy-title">07 — Құпиялылық</h2>
+      <h2 id="privacy-title"><span>07</span> — <span data-i18n="privacy.title">Құпиялылық</span></h2>
     </section>
   </main>
 
