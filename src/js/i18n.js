@@ -70,7 +70,7 @@ const I18N = {
     "contact.text": "Маған электрондық пошта арқылы жазыңыз немесе GitHub-тағы жобаларымды қараңыз.",
     "contact.emailLabel": "Пошта",
     "contact.githubLabel": "GitHub",
-    "contact.githubLink": "GitHub профилі (жаңа қойындыда ашылады)",
+    "contact.githubLink": "github.com/Batyrzhan-Orunbay — GitHub профилі (жаңа қойындыда ашылады)",
 
     "form.title": "Хабарлама жазу",
     "form.note": "Форма ештеңені сақтамайды және серверге жібермейді: ол тек сіздің пошта қолданбаңызды толтырылған хатпен ашады.",
@@ -169,7 +169,7 @@ const I18N = {
     "contact.text": "Напишите мне на почту или посмотрите мои проекты на GitHub.",
     "contact.emailLabel": "Почта",
     "contact.githubLabel": "GitHub",
-    "contact.githubLink": "Профиль на GitHub (откроется в новой вкладке)",
+    "contact.githubLink": "github.com/Batyrzhan-Orunbay — профиль на GitHub (откроется в новой вкладке)",
 
     "form.title": "Написать сообщение",
     "form.note": "Форма ничего не сохраняет и не отправляет на сервер: она только открывает ваше почтовое приложение с заполненным письмом.",
@@ -268,7 +268,7 @@ const I18N = {
     "contact.text": "Write to me by email or have a look at my projects on GitHub.",
     "contact.emailLabel": "Email",
     "contact.githubLabel": "GitHub",
-    "contact.githubLink": "GitHub profile (opens in a new tab)",
+    "contact.githubLink": "github.com/Batyrzhan-Orunbay — GitHub profile (opens in a new tab)",
 
     "form.title": "Send a message",
     "form.note": "The form stores nothing and sends nothing to a server: it only opens your own email app with the message filled in.",
