@@ -257,6 +257,48 @@
     }
   }
 
+  /* Form fields: bottom border only. The border uses "muted" (7.1:1), because
+     an input's boundary needs >= 3:1 (WCAG 1.4.11); the hairline colour would fail. */
+  .field-input {
+    display: block;
+    width: 100%;
+    margin-top: --spacing(2);
+    border-bottom: 1px solid var(--color-muted);
+    background-color: transparent;
+    padding-block: --spacing(2);
+    font-size: var(--text-lg);
+
+    &[aria-invalid="true"] {
+      border-bottom: 2px solid var(--color-accent);
+    }
+  }
+
+  /* Error text (also linked to the field with aria-describedby, so not colour alone). */
+  .field-error {
+    margin-top: --spacing(2);
+    font-size: var(--text-sm);
+    color: var(--color-accent);
+
+    &:empty {
+      display: none;
+    }
+  }
+
+  .button-primary {
+    background-color: var(--color-ink);
+    color: var(--color-paper);
+    padding: --spacing(3) --spacing(6);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-label);
+    cursor: pointer;
+
+    &:hover {
+      background-color: var(--color-accent);
+    }
+  }
+
   /* KK / RU / EN buttons; the active one is filled. */
   .lang-button {
     min-width: --spacing(10);

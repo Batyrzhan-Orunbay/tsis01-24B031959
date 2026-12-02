@@ -133,6 +133,90 @@
     });
   }
 
+  /* ---------- Contact form ---------- */
+
+  const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  /** Returns the i18n key of the field's error, or "" if the value is valid. */
+  function validateField(field) {
+    const value = field.value.trim();
+    if (field.name === "name") return value.length >= 2 ? "" : "form.error.name";
+    if (field.name === "email") {
+      if (!value) return "form.error.emailRequired";
+      return EMAIL_PATTERN.test(value) ? "" : "form.error.emailInvalid";
+    }
+    if (field.name === "message") return value.length >= 10 ? "" : "form.error.message";
+    return "";
+  }
+
+  /**
+   * Shows a translated message in an element (empty key = clear it).
+   * Setting data-i18n means applyLanguage() re-translates it on a language switch.
+   */
+  function setMessage(el, key) {
+    if (key) {
+      el.dataset.i18n = key;
+      el.textContent = t(key);
+    } else {
+      delete el.dataset.i18n;
+      el.textContent = "";
+    }
+  }
+
+  /** Error text under the field (linked via aria-describedby) plus aria-invalid. */
+  function showFieldError(field, key) {
+    setMessage(document.getElementById(field.id + "-error"), key);
+    if (key) {
+      field.setAttribute("aria-invalid", "true");
+    } else {
+      field.removeAttribute("aria-invalid");
+    }
+  }
+
+  /** Builds "mailto:address?subject=...&body=..." from the form's own action attribute. */
+  function buildMailto(form, name, email, message) {
+    const subject = t("form.mailSubject") + ": " + name;
+    const body = message + "\n\n— " + name + "\n" + email;
+    return form.getAttribute("action") +
+      "?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(body);
+  }
+
+  function initContactForm() {
+    const form = document.getElementById("contact-form");
+    if (!form) return;
+    const status = document.getElementById("contact-form-status");
+    const fields = Array.from(form.querySelectorAll("input, textarea"));
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault(); // never let the browser submit the form itself
+
+      let firstInvalid = null;
+      fields.forEach(function (field) {
+        const key = validateField(field);
+        showFieldError(field, key);
+        if (key && !firstInvalid) firstInvalid = field;
+      });
+
+      if (firstInvalid) {
+        setMessage(status, "form.status.errors");
+        firstInvalid.focus();
+        return;
+      }
+
+      const value = function (name) { return form.elements.namedItem(name).value.trim(); };
+      setMessage(status, "form.status.success");
+      window.location.href = buildMailto(form, value("name"), value("email"), value("message"));
+    });
+
+    // Once a field shows an error, re-check it while typing so the error disappears when fixed.
+    fields.forEach(function (field) {
+      field.addEventListener("input", function () {
+        if (field.hasAttribute("aria-invalid")) showFieldError(field, validateField(field));
+      });
+    });
+  }
+
   /**
    * Developer check, run in the browser console: checkI18n()
    * Lists keys (used in the page or defined in any language) that are missing in a language.
@@ -160,4 +244,5 @@
   document.documentElement.classList.add("js");
   initLanguageSwitcher();
   initMobileMenu();
+  initContactForm();
 })();

@@ -174,6 +174,34 @@
                    aria-label="GitHub профилі (жаңа қойындыда ашылады)" data-i18n-attr="aria-label:contact.githubLink">github.com/Batyrzhan-Orunbay</a></dd>
           </div>
         </dl>
+
+        <!-- Nothing is sent to a server: main.js validates and opens a mailto: link.
+             Without JS the browser falls back to the mailto: action itself. -->
+        <form id="contact-form" class="mt-16 max-w-prose" action="mailto:batyrzhan0607@gmail.com" method="post" enctype="text/plain" novalidate aria-labelledby="contact-form-title">
+          <h3 id="contact-form-title" class="text-2xl font-bold tracking-tight" data-i18n="form.title">Хабарлама жазу</h3>
+          <p class="mt-3 text-muted" data-i18n="form.note">Форма ештеңені сақтамайды және серверге жібермейді: ол тек сіздің пошта қолданбаңызды толтырылған хатпен ашады.</p>
+
+          <div class="mt-8">
+            <label for="contact-name" class="label block" data-i18n="form.name">Атыңыз</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="100" class="field-input" aria-describedby="contact-name-error">
+            <p id="contact-name-error" class="field-error"></p>
+          </div>
+
+          <div class="mt-6">
+            <label for="contact-email" class="label block" data-i18n="form.email">Электрондық поштаңыз</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="254" class="field-input" aria-describedby="contact-email-error">
+            <p id="contact-email-error" class="field-error"></p>
+          </div>
+
+          <div class="mt-6">
+            <label for="contact-message" class="label block" data-i18n="form.message">Хабарлама</label>
+            <textarea id="contact-message" name="message" rows="6" required maxlength="1500" class="field-input resize-y" aria-describedby="contact-message-error"></textarea>
+            <p id="contact-message-error" class="field-error"></p>
+          </div>
+
+          <button type="submit" class="button-primary mt-8" data-i18n="form.submit">Пошта қолданбасында ашу</button>
+          <p id="contact-form-status" class="mt-4 min-h-6" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
 
@@ -183,6 +211,7 @@
         <li data-i18n="privacy.published">Мұнда жарияланған: аты-жөнім, фотосуретім, оқуым, жобаларым, электрондық пошта мекенжайым және GitHub профилім.</li>
         <li data-i18n="privacy.photo">Фотосурет менің келісіміммен жарияланған.</li>
         <li data-i18n="privacy.noTracking">Сайтта cookie файлдары, аналитика және бақылау құралдары қолданылмайды.</li>
+        <li data-i18n="privacy.form">Байланыс формасы деректерді сақтамайды және серверге жібермейді: ол тек сіздің пошта қолданбаңызды ашады.</li>
         <li data-i18n="privacy.storage">Браузеріңізде тек таңдалған тіл сақталады (localStorage); бұл дерек құрылғыңыздан ешқайда жіберілмейді.</li>
         <li data-i18n="privacy.fonts">Қаріптер осы сайттың өзінде орналасқан; бөгде серверлерге сұраулар жіберілмейді.</li>
       </ul>
