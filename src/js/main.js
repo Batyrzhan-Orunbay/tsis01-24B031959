@@ -177,6 +177,10 @@
 
   const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+  // Some mail apps ignore or cut off longer mailto: links. Cyrillic letters take
+  // 6 URL characters each (%D0%B0), so a long message can easily exceed this.
+  const MAX_MAILTO_LENGTH = 1800;
+
   /** Returns the i18n key of the field's error, or "" if the value is valid. */
   function validateField(field) {
     const value = field.value.trim();
@@ -245,8 +249,19 @@
       }
 
       const value = function (name) { return form.elements.namedItem(name).value.trim(); };
+      const mailto = buildMailto(form, value("name"), value("email"), value("message"));
+
+      // Too long for a mailto: link: ask to shorten the message, do not open the mail app.
+      if (mailto.length > MAX_MAILTO_LENGTH) {
+        const messageField = form.elements.namedItem("message");
+        showFieldError(messageField, "form.error.tooLong");
+        setMessage(status, "form.status.errors");
+        messageField.focus();
+        return;
+      }
+
       setMessage(status, "form.status.success");
-      window.location.href = buildMailto(form, value("name"), value("email"), value("message"));
+      window.location.href = mailto;
     });
 
     // Once a field shows an error, re-check it while typing so the error disappears when fixed.
