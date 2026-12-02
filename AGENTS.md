@@ -25,7 +25,7 @@ npm run build:css                               # same command via package.json
 npm run watch:css                               # rebuild on save
 
 # Quick checks
-grep -rn "http://" src | grep -v 'xmlns="http://www.w3.org/2000/svg"'   # must print nothing
+grep -rn "http://" src                          # must print nothing
 node --check src/js/main.js && node --check src/js/i18n.js
 ```
 
@@ -39,7 +39,7 @@ In the browser console, `checkI18n()` lists i18n keys missing in any language (e
 - **JavaScript:** one IIFE in `src/js/main.js`, small commented functions, `"use strict"`. Text goes in with `textContent` only — never `innerHTML` with any input. No inline event handlers. `localStorage` only inside `try/catch`.
 - **Progressive enhancement:** content must be visible and usable without JS. Anything hidden for an effect (mobile menu, scroll reveal) is hidden only through classes that JS adds (`html.js`, `.reveal`).
 - **Motion:** short transitions only; all of them off under `prefers-reduced-motion: reduce`.
-- **Links and assets:** `https://` only; external links get `target="_blank" rel="noopener noreferrer"` and a translated "(opens in a new tab)" aria-label. Paths in `404.html` are root-absolute (`/css/…`, `/js/…`). The only allowed `http://` string is the SVG namespace `xmlns="http://www.w3.org/2000/svg"` in `src/favicon.svg`: it is an identifier, never requested, and must keep exactly this value.
+- **Links and assets:** `https://` only; external links get `target="_blank" rel="noopener noreferrer"` and a translated "(opens in a new tab)" aria-label. Paths in `404.html` are root-absolute (`/css/…`, `/js/…`).
 - **Accessibility:** one `<h1>` per page, logical heading order, landmarks, visible focus, text contrast ≥ 4.5:1 (accent `#e30613` is 4.51:1 on `#f7f6f2` — use it only for small details, never body text).
 - **Assets:** only self-made or openly licensed (Inter, SIL OFL 1.1). Images: compressed, metadata stripped, `width`/`height` and translated alt.
 - **Commits:** small, one step each, Conventional Commits (`feat:`, `fix:`, `style:`, `docs:`, `chore:`).
