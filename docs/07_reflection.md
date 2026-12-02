@@ -1,10 +1,13 @@
-# Reflection (400-600 words)
+# 07 — Reflection
 
-## From first prompt to launch
+**From first prompt to launch.** My first prompt described a minimalist Swiss-style site with Tailwind, three languages, a personal photo and even a "fake login". The final site is different in several ways. I removed the fake login before writing any code, because a cosmetic login without real access control is misleading and gives no credit. The design changed while I was building it: the Swiss grid and typography came first, and later I added subtle animations — sections fading in on scroll, link underlines and a smooth language switch — which are switched off for visitors who prefer reduced motion. Small but important things were added only after testing the live site: a favicon (the browser was getting a 404), an HTTP-to-HTTPS redirect, a clearer privacy note about the hosting cookie and a check that blocks contact messages that are too long for a mail app.
 
-## What I verified
+**How AI helped and where it was wrong.** The AI was most useful for the architecture: one page with anchored sections, all texts in one `i18n.js` file with the Kazakh text also written in the HTML so the page works without JavaScript, and Tailwind compiled locally instead of a CDN. It also found some of its own mistakes, for example an `http://` link inside the font licence file and an inconsistent menu label. But it was wrong more than once. A font file of unknown origin was in the project and might not show Kazakh letters. One Kazakh word in the project description had the wrong meaning. My year of study was entered wrongly twice (first 2nd year, then the graduation year 2027 instead of 2028), and I only noticed because I read the page myself. The first favicon added an `http://` string and an exception to the rules, so I asked for a simpler solution. In the code review I accepted nine suggestions, corrected one (the message length limit) and rejected two that added complexity or risk without a clear benefit.
 
-## Remaining limitations
+**What I verified myself.** I worked step by step: after every commit I opened the site in the browser and checked it before pushing. I read the Kazakh and Russian translations, checked every fact about myself, and compared the design documents with the real code. On the deployed site I ran 18 tests, including a 375 px phone layout, the Network tab, Lighthouse, Safari on an iPhone and the page with JavaScript disabled. A fellow student, Nursultan, tested the site on his phone and finished all five tasks without help.
 
-## Next improvement
+**The hardest part.** Testing was the hardest part. InfinityFree shows an anti-bot JavaScript page to tools like `curl`, so automated checks could not reach my files, and I had to test in real browsers and record evidence for every acceptance criterion. Deployment also taught me to be careful: my first upload put the `src` folder inside `htdocs`, and renaming the project folder while the AI session was open broke the session.
 
+**Remaining limitations.** The host's anti-bot page lowers the Lighthouse Best Practices score and means a first-time visitor without JavaScript sees a host message instead of my page. The contact form depends on the visitor's mail app, and the free plan does not let me rely on security headers such as a Content-Security-Policy.
+
+**Next improvement.** I want to add a "My blog" section where I can write short posts about my projects and studies, in all three languages. My tester also suggested a little more animation, so I would try a slightly stronger intro animation that still respects reduced motion.
