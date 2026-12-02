@@ -1,5 +1,10 @@
 /*
- * Site behaviour: language switching.
+ * Site behaviour (one IIFE, used by index.html and 404.html):
+ *   1. Language switching (KK / RU / EN, localStorage, ?lang=)
+ *   2. Mobile menu (below lg)
+ *   3. Scroll reveal (off under prefers-reduced-motion)
+ *   4. Contact form validation and mailto: link
+ *   5. checkI18n() developer check in the browser console
  * Texts come from I18N (js/i18n.js, loaded before this file).
  */
 (function () {
