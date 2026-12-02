@@ -1,3 +1,10 @@
 # Apache settings for InfinityFree (this file is uploaded to htdocs/ with the rest of src/).
 # Unknown URLs show the translated custom error page.
 ErrorDocument 404 /404.html
+
+# Always use HTTPS: permanently redirect plain HTTP requests to the same URL over https://.
+# InfinityFree may terminate TLS in front of Apache, so X-Forwarded-Proto is checked as well.
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
