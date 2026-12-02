@@ -20,6 +20,7 @@ const I18N = {
     "nav.contact": "Байланыс",
     "nav.privacy": "Құпиялылық",
     "lang.label": "Сайт тілі",
+    "menu.label": "Мәзір",
 
     "intro.label": "Ақпараттық жүйелер · KBTU",
     "intro.nickname": "Лақап атым — «Batya».",
@@ -94,6 +95,7 @@ const I18N = {
     "nav.contact": "Контакты",
     "nav.privacy": "Конфиденциальность",
     "lang.label": "Язык сайта",
+    "menu.label": "Меню",
 
     "intro.label": "Информационные системы · KBTU",
     "intro.nickname": "Можно просто «Batya».",
@@ -168,6 +170,7 @@ const I18N = {
     "nav.contact": "Contact",
     "nav.privacy": "Privacy",
     "lang.label": "Site language",
+    "menu.label": "Menu",
 
     "intro.label": "Information Systems · KBTU",
     "intro.nickname": "Also known as “Batya”.",

@@ -92,6 +92,47 @@
     applyLanguage(getInitialLang());
   }
 
+  /* ---------- Mobile menu ---------- */
+
+  /**
+   * The menu button only exists for small screens (hidden by CSS from lg up).
+   * Opening/closing toggles aria-expanded on the button and .is-open on the nav.
+   */
+  function initMobileMenu() {
+    const button = document.querySelector('[data-testid="menu"]');
+    if (!button) return;
+    const nav = document.getElementById(button.getAttribute("aria-controls"));
+    if (!nav) return;
+
+    function isOpen() {
+      return button.getAttribute("aria-expanded") === "true";
+    }
+
+    function setOpen(open) {
+      button.setAttribute("aria-expanded", String(open));
+      nav.classList.toggle("is-open", open);
+    }
+
+    button.hidden = false;
+
+    button.addEventListener("click", function () {
+      setOpen(!isOpen());
+    });
+
+    // Choosing a section closes the menu.
+    nav.addEventListener("click", function (event) {
+      if (event.target.closest("a")) setOpen(false);
+    });
+
+    // Escape closes the menu and returns focus to the button.
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && isOpen()) {
+        setOpen(false);
+        button.focus();
+      }
+    });
+  }
+
   /**
    * Developer check, run in the browser console: checkI18n()
    * Lists keys (used in the page or defined in any language) that are missing in a language.
@@ -115,5 +156,8 @@
   window.checkI18n = checkI18n;
 
   /* ---------- Start ---------- */
+  // Marks that JS is running; CSS only collapses the mobile nav when this class is present.
+  document.documentElement.classList.add("js");
   initLanguageSwitcher();
+  initMobileMenu();
 })();

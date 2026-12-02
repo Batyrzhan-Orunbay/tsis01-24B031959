@@ -187,6 +187,76 @@
     }
   }
 
+  /* Mobile menu (below lg). Collapsed only when JS runs (html.js), so the nav is
+     never lost without JS. Height animates via grid rows 0fr -> 1fr;
+     visibility keeps closed links out of the Tab order. */
+  .site-nav {
+    @media (width < 64rem) {
+      .js & {
+        display: grid;
+        grid-template-rows: 0fr;
+        visibility: hidden;
+        transition: grid-template-rows 300ms ease, visibility 0s 300ms;
+      }
+
+      .js &.is-open {
+        grid-template-rows: 1fr;
+        visibility: visible;
+        transition: grid-template-rows 300ms ease, visibility 0s;
+      }
+    }
+  }
+
+  /* Clipping is needed only while the mobile menu collapses
+     (elsewhere it would cut off the link underlines). */
+  .site-nav-inner {
+    @media (width < 64rem) {
+      .js & {
+        min-height: 0;
+        overflow: hidden;
+      }
+    }
+  }
+
+  .menu-button {
+    align-items: center;
+    gap: --spacing(2);
+    height: --spacing(9);
+    padding-inline: --spacing(3);
+    border: 1px solid var(--color-line);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-label);
+    cursor: pointer;
+
+    &:hover {
+      border-color: var(--color-ink);
+    }
+  }
+
+  /* Two lines turn into an X when the menu is open. */
+  .menu-icon path {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: transform 300ms ease;
+  }
+
+  [aria-expanded="true"] .menu-icon-top {
+    transform: translateY(3px) rotate(45deg);
+  }
+
+  [aria-expanded="true"] .menu-icon-bottom {
+    transform: translateY(-3px) rotate(-45deg);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .site-nav,
+    .menu-icon path {
+      transition: none !important;
+    }
+  }
+
   /* KK / RU / EN buttons; the active one is filled. */
   .lang-button {
     min-width: --spacing(10);

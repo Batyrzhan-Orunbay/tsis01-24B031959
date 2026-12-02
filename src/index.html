@@ -12,23 +12,36 @@
 <body class="bg-paper text-ink antialiased">
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-ink focus:px-4 focus:py-2 focus:text-paper" data-i18n="skip">Негізгі мазмұнға өту</a>
 
-  <header class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-8 gap-y-4 px-5 py-5 md:px-10">
+  <header class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-8 px-5 py-5 md:px-10">
     <a href="#top" class="text-lg font-bold tracking-tight" data-i18n-attr="aria-label:brand.label" aria-label="Batya — беттің басына">Batya</a>
-    <nav class="order-last w-full lg:order-none lg:w-auto" aria-label="Негізгі мәзір" data-i18n-attr="aria-label:nav.label">
-      <ul class="flex flex-wrap gap-x-5 gap-y-2 text-xs uppercase tracking-label">
-        <li><a href="#education" class="link" data-i18n="nav.education">Білімі</a></li>
-        <li><a href="#subjects" class="link" data-i18n="nav.subjects">Пәндер</a></li>
-        <li><a href="#activities" class="link" data-i18n="nav.activities">Хобби</a></li>
-        <li><a href="#projects" class="link" data-i18n="nav.projects">Жобалар</a></li>
-        <li><a href="#plans" class="link" data-i18n="nav.plans">Жоспарлар</a></li>
-        <li><a href="#contact" class="link" data-i18n="nav.contact">Байланыс</a></li>
-        <li><a href="#privacy" class="link" data-i18n="nav.privacy">Құпиялылық</a></li>
-      </ul>
+    <!-- Below lg the nav collapses behind the menu button (only when JS runs; see .site-nav in tailwind/input.css). -->
+    <nav id="site-nav" class="site-nav order-last w-full lg:order-none lg:w-auto" aria-label="Негізгі мәзір" data-i18n-attr="aria-label:nav.label">
+      <div class="site-nav-inner">
+        <ul class="flex flex-col pt-3 text-xs lg:pt-0 uppercase tracking-label lg:flex-row lg:flex-wrap lg:gap-x-5 lg:gap-y-2">
+          <li><a href="#education" class="link inline-block py-2 lg:py-0" data-i18n="nav.education">Білімі</a></li>
+          <li><a href="#subjects" class="link inline-block py-2 lg:py-0" data-i18n="nav.subjects">Пәндер</a></li>
+          <li><a href="#activities" class="link inline-block py-2 lg:py-0" data-i18n="nav.activities">Хобби</a></li>
+          <li><a href="#projects" class="link inline-block py-2 lg:py-0" data-i18n="nav.projects">Жобалар</a></li>
+          <li><a href="#plans" class="link inline-block py-2 lg:py-0" data-i18n="nav.plans">Жоспарлар</a></li>
+          <li><a href="#contact" class="link inline-block py-2 lg:py-0" data-i18n="nav.contact">Байланыс</a></li>
+          <li><a href="#privacy" class="link inline-block py-2 lg:py-0" data-i18n="nav.privacy">Құпиялылық</a></li>
+        </ul>
+      </div>
     </nav>
-    <div class="flex gap-1" role="group" aria-label="Сайт тілі" data-i18n-attr="aria-label:lang.label">
-      <button type="button" class="lang-button" data-lang="kk" data-testid="lang-kk" aria-pressed="true">KK<span class="sr-only" lang="kk"> — Қазақша</span></button>
-      <button type="button" class="lang-button" data-lang="ru" data-testid="lang-ru" aria-pressed="false">RU<span class="sr-only" lang="ru"> — Русский</span></button>
-      <button type="button" class="lang-button" data-lang="en" data-testid="lang-en" aria-pressed="false">EN<span class="sr-only" lang="en"> — English</span></button>
+    <div class="flex items-center gap-3">
+      <div class="flex gap-1" role="group" aria-label="Сайт тілі" data-i18n-attr="aria-label:lang.label">
+        <button type="button" class="lang-button" data-lang="kk" data-testid="lang-kk" aria-pressed="true">KK<span class="sr-only" lang="kk"> — Қазақша</span></button>
+        <button type="button" class="lang-button" data-lang="ru" data-testid="lang-ru" aria-pressed="false">RU<span class="sr-only" lang="ru"> — Русский</span></button>
+        <button type="button" class="lang-button" data-lang="en" data-testid="lang-en" aria-pressed="false">EN<span class="sr-only" lang="en"> — English</span></button>
+      </div>
+      <!-- Hidden until main.js runs, so without JS the nav simply stays open. -->
+      <button type="button" class="menu-button inline-flex lg:hidden" data-testid="menu" aria-expanded="false" aria-controls="site-nav" hidden>
+        <span data-i18n="menu.label">Мәзір</span>
+        <svg class="menu-icon" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true" focusable="false">
+          <path class="menu-icon-top" d="M0 3h18" stroke="currentColor" stroke-width="1.5"/>
+          <path class="menu-icon-bottom" d="M0 9h18" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </button>
     </div>
   </header>
 
