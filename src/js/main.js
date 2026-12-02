@@ -280,10 +280,15 @@
   window.checkI18n = checkI18n;
 
   /* ---------- Start ---------- */
+  // If i18n.js did not load, stop before adding html.js: the page stays in its
+  // no-JS state (Kazakh text, nav always open) instead of hiding the mobile nav.
+  if (typeof I18N === "undefined") return;
+
   // Marks that JS is running; CSS only collapses the mobile nav when this class is present.
   document.documentElement.classList.add("js");
-  initLanguageSwitcher();
+  // The menu goes first, so an error in a later step can never leave the nav collapsed without its button.
   initMobileMenu();
+  initLanguageSwitcher();
   initContactForm();
   initScrollReveal();
 })();
