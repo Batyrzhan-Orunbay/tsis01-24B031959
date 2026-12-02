@@ -34,7 +34,7 @@ const I18N = {
     "education.majorLabel": "Мамандық",
     "education.major": "Ақпараттық жүйелер",
     "education.yearLabel": "Курс / бітіру жылы",
-    "education.year": "3-курс, 2027 жылы бітіремін",
+    "education.year": "3-курс, 2028 жылы бітіремін",
     "education.lyceumLabel": "Мектеп",
     "education.lyceum": "Zhanaozen Bilim Innovation Lyceum, Жаңаөзен қ., Маңғыстау облысы",
 
@@ -133,7 +133,7 @@ const I18N = {
     "education.majorLabel": "Специальность",
     "education.major": "Информационные системы",
     "education.yearLabel": "Курс / год выпуска",
-    "education.year": "3 курс, выпуск в 2027 году",
+    "education.year": "3 курс, выпуск в 2028 году",
     "education.lyceumLabel": "Школа",
     "education.lyceum": "Zhanaozen Bilim Innovation Lyceum, г. Жанаозен, Мангистауская область",
 
@@ -232,7 +232,7 @@ const I18N = {
     "education.majorLabel": "Major",
     "education.major": "Information Systems",
     "education.yearLabel": "Year of study / graduation",
-    "education.year": "3rd year, graduating in 2027",
+    "education.year": "3rd year, graduating in 2028",
     "education.lyceumLabel": "High school",
     "education.lyceum": "Zhanaozen Bilim Innovation Lyceum, Zhanaozen, Mangystau region",
 
