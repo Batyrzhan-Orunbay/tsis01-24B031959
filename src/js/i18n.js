@@ -92,7 +92,16 @@ const I18N = {
     "privacy.noTracking": "Сайтта cookie файлдары, аналитика және бақылау құралдары қолданылмайды.",
     "privacy.form": "Байланыс формасы деректерді сақтамайды және серверге жібермейді: ол тек сіздің пошта қолданбаңызды ашады.",
     "privacy.storage": "Браузеріңізде тек таңдалған тіл сақталады (localStorage); бұл дерек құрылғыңыздан ешқайда жіберілмейді.",
-    "privacy.fonts": "Қаріптер осы сайттың өзінде орналасқан; бөгде серверлерге сұраулар жіберілмейді."
+    "privacy.fonts": "Қаріптер осы сайттың өзінде орналасқан; бөгде серверлерге сұраулар жіберілмейді.",
+
+    /* 404 page */
+    "brand.home": "Batya — басты бет",
+    "notFound.metaTitle": "Бет табылмады — Batyrzhan Orunbay",
+    "notFound.metaDescription": "Сұралған бет табылмады. Batyrzhan Orunbay сайтының басты бетіне оралыңыз.",
+    "notFound.label": "Қате 404",
+    "notFound.title": "Бет табылмады",
+    "notFound.text": "Сіз іздеген бет жоқ немесе оның мекенжайы өзгерген.",
+    "notFound.home": "Басты бетке оралу"
   },
 
   ru: {
@@ -182,7 +191,16 @@ const I18N = {
     "privacy.noTracking": "Сайт не использует cookie, аналитику и отслеживание.",
     "privacy.form": "Форма обратной связи ничего не сохраняет и не отправляет на сервер: она только открывает ваше почтовое приложение.",
     "privacy.storage": "В браузере сохраняется только выбранный язык (localStorage); эти данные не покидают ваше устройство.",
-    "privacy.fonts": "Шрифты размещены на этом сайте; запросы к сторонним серверам не отправляются."
+    "privacy.fonts": "Шрифты размещены на этом сайте; запросы к сторонним серверам не отправляются.",
+
+    /* 404 page */
+    "brand.home": "Batya — главная страница",
+    "notFound.metaTitle": "Страница не найдена — Batyrzhan Orunbay",
+    "notFound.metaDescription": "Запрошенная страница не найдена. Вернитесь на главную страницу сайта Batyrzhan Orunbay.",
+    "notFound.label": "Ошибка 404",
+    "notFound.title": "Страница не найдена",
+    "notFound.text": "Страницы, которую вы ищете, нет, или её адрес изменился.",
+    "notFound.home": "Вернуться на главную"
   },
 
   en: {
@@ -272,6 +290,15 @@ const I18N = {
     "privacy.noTracking": "This site uses no cookies, no analytics and no tracking.",
     "privacy.form": "The contact form stores nothing and sends nothing to a server; it only opens your own email app.",
     "privacy.storage": "The only thing saved in your browser is the chosen language (localStorage); it never leaves your device.",
-    "privacy.fonts": "The fonts are served from this site; no requests are made to third-party servers."
+    "privacy.fonts": "The fonts are served from this site; no requests are made to third-party servers.",
+
+    /* 404 page */
+    "brand.home": "Batya — home page",
+    "notFound.metaTitle": "Page not found — Batyrzhan Orunbay",
+    "notFound.metaDescription": "The requested page was not found. Return to the home page of Batyrzhan Orunbay's website.",
+    "notFound.label": "Error 404",
+    "notFound.title": "Page not found",
+    "notFound.text": "The page you are looking for does not exist or its address has changed.",
+    "notFound.home": "Back to the home page"
   }
 };

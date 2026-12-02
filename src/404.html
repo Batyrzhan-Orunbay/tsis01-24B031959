@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="notFound.metaTitle">Бет табылмады — Batyrzhan Orunbay</title>
+  <meta name="description" data-i18n-attr="content:notFound.metaDescription" content="Сұралған бет табылмады. Batyrzhan Orunbay сайтының басты бетіне оралыңыз.">
+  <meta name="robots" content="noindex">
+  <!-- Root-absolute paths: Apache serves this page at any unknown URL (e.g. /a/b/c). -->
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/i18n.js" defer></script>
+  <script src="/js/main.js" defer></script>
+</head>
+<body class="bg-paper text-ink antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-ink focus:px-4 focus:py-2 focus:text-paper" data-i18n="skip">Негізгі мазмұнға өту</a>
+
+  <header class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-8 px-5 py-5 md:px-10">
+    <a href="/" class="text-lg font-bold tracking-tight" data-i18n-attr="aria-label:brand.home" aria-label="Batya — басты бет">Batya</a>
+    <div class="flex gap-1" role="group" aria-label="Сайт тілі" data-i18n-attr="aria-label:lang.label">
+      <button type="button" class="lang-button" data-lang="kk" data-testid="lang-kk" aria-pressed="true">KK<span class="sr-only" lang="kk"> — Қазақша</span></button>
+      <button type="button" class="lang-button" data-lang="ru" data-testid="lang-ru" aria-pressed="false">RU<span class="sr-only" lang="ru"> — Русский</span></button>
+      <button type="button" class="lang-button" data-lang="en" data-testid="lang-en" aria-pressed="false">EN<span class="sr-only" lang="en"> — English</span></button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="mx-auto max-w-7xl px-5 md:px-10">
+    <div class="grid grid-cols-12 gap-x-6 border-t border-line py-20 md:py-32">
+      <div class="col-span-12 md:col-span-8">
+        <p class="label" data-i18n="notFound.label">Қате 404</p>
+        <!-- Decorative large number; the label above already says "404" in words for screen readers. -->
+        <p class="mt-4 text-8xl font-bold leading-none tracking-tight text-accent md:text-[12rem]" aria-hidden="true">404</p>
+        <h1 class="mt-8 text-4xl font-bold tracking-tight md:text-6xl" data-i18n="notFound.title">Бет табылмады</h1>
+        <p class="mt-6 max-w-prose text-lg leading-relaxed text-muted" data-i18n="notFound.text">Сіз іздеген бет жоқ немесе оның мекенжайы өзгерген.</p>
+        <p class="mt-10">
+          <a href="/" class="link text-lg font-bold"><span data-i18n="notFound.home">Басты бетке оралу</span> <span aria-hidden="true">→</span></a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="mx-auto max-w-7xl px-5 md:px-10">
+    <p class="label border-t border-line py-8">© 2026 Batyrzhan Orunbay</p>
+  </footer>
+</body>
+</html>

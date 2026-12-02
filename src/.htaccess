@@ -1,0 +1,3 @@
+# Apache settings for InfinityFree (this file is uploaded to htdocs/ with the rest of src/).
+# Unknown URLs show the translated custom error page.
+ErrorDocument 404 /404.html
