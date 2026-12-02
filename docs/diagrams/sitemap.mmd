@@ -1,0 +1,17 @@
+%% Sitemap — single-page site + 404
+flowchart TD
+    Home["index.html (one page)"]
+    Home --> Intro["#top — Intro<br/>data-section=intro"]
+    Home --> Edu["#education — 01 Education"]
+    Home --> Sub["#subjects — 02 Subjects"]
+    Home --> Act["#activities — 03 Hobbies & achievements"]
+    Home --> Proj["#projects — 04 Projects"]
+    Home --> Plans["#plans — 05 Plans"]
+    Home --> Contact["#contact — 06 Contact + form"]
+    Home --> Priv["#privacy — 07 Privacy"]
+    E404["404.html (any unknown URL)"] -->|"link home"| Home
+    Proj -.->|"new tab"| GH1["github.com/…/Wernher"]
+    Proj -.->|"new tab"| GH2["github.com/…/GymBookingSystem"]
+    Contact -.->|"mailto"| Mail["Visitor's mail app"]
+    Lang{{"Header on every page:<br/>KK | RU | EN (+ Menu < 1024 px)"}} --- Home
+    Lang --- E404

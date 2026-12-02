@@ -1,0 +1,23 @@
+@startuml usecase
+' Use-case diagram — personal website
+left to right direction
+actor Visitor
+actor "Recruiter / Teacher" as Recruiter
+Visitor <|-- Recruiter
+rectangle "Personal website" {
+  usecase "Read profile sections" as UC1
+  usecase "Switch language (kk/ru/en)" as UC2
+  usecase "Navigate with mobile menu" as UC3
+  usecase "Open project on GitHub" as UC4
+  usecase "Send message via contact form" as UC5
+  usecase "Validate form input" as UC6
+  usecase "Read privacy statement" as UC7
+}
+Visitor --> UC1
+Visitor --> UC2
+Visitor --> UC3
+Visitor --> UC5
+Visitor --> UC7
+Recruiter --> UC4
+UC5 ..> UC6 : <<include>>
+@enduml

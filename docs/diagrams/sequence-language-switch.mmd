@@ -1,0 +1,23 @@
+%% Sequence diagram — switching the language
+sequenceDiagram
+    actor V as Visitor
+    participant B as Language button (data-testid=lang-ru)
+    participant M as main.js
+    participant D as I18N dictionary (i18n.js)
+    participant DOM as Page (DOM)
+    participant S as localStorage
+
+    V->>B: click "RU"
+    B->>M: click event → setLanguage("ru")
+    M->>M: check "ru" is in LANGS and differs from current
+    M->>DOM: document.documentElement.lang = "ru"
+    loop every [data-i18n] / [data-i18n-attr] element
+        M->>D: t(key, "ru")
+        D-->>M: Russian text (fallback: Kazakh)
+        M->>DOM: textContent / setAttribute
+    end
+    M->>DOM: aria-pressed=true on RU, false on KK/EN
+    M->>S: setItem("site-lang", "ru") (try/catch)
+    M->>DOM: update ?lang= in URL if present (history.replaceState)
+    M->>DOM: short fade-in (skipped if prefers-reduced-motion)
+    DOM-->>V: page shown in Russian

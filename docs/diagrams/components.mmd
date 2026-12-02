@@ -1,0 +1,32 @@
+%% Component diagram — static site on InfinityFree
+flowchart LR
+    subgraph Browser["Visitor's browser"]
+        HTML["index.html / 404.html<br/>semantic HTML, Kazakh text inline,<br/>data-i18n keys, data-section, data-testid"]
+        CSS["css/styles.css<br/>(compiled Tailwind, design tokens)"]
+        I18N["js/i18n.js<br/>I18N = { kk, ru, en }"]
+        subgraph MAIN["js/main.js"]
+            LS["Language switcher<br/>getInitialLang · setLanguage · applyLanguage"]
+            MENU["Mobile menu<br/>aria-expanded · Escape"]
+            FORM["Contact form<br/>validation · mailto builder"]
+            REV["Scroll reveal<br/>IntersectionObserver · reduced motion"]
+        end
+        STORE[("localStorage<br/>site-lang")]
+        ASSETS["assets/fonts (Inter, OFL)<br/>assets/img/me.jpg"]
+    end
+    subgraph Host["InfinityFree (Apache, HTTPS)"]
+        HT[".htaccess<br/>ErrorDocument 404"]
+        FILES["htdocs/ = repository src/"]
+    end
+    subgraph Dev["Developer machine"]
+        TW["tailwind/input.css + Tailwind CLI"]
+    end
+    TW -->|"npm run build:css"| CSS
+    FILES -->|"HTTPS"| HTML
+    HT --> HTML
+    HTML --> CSS
+    HTML --> I18N
+    HTML --> MAIN
+    HTML --> ASSETS
+    LS --> I18N
+    LS --> STORE
+    FORM -->|"mailto:"| MAILAPP["Visitor's mail app"]
