@@ -37,7 +37,7 @@ Every acceptance criterion from `requirements.csv` is covered by at least one te
 | Text and UI contrast | WCAG formula (Node) | Accent 4.51:1 light, 6.14:1 dark; muted text 7.10:1; body 17.46:1 |
 | Layout at 375 / 768 / 1440 px | Headless Firefox screenshots (`docs/evidence/style-*.png`) | No horizontal overflow |
 | Live site: language switch, 404 page, favicon, privacy text | Automated browser check by Claude (claude.ai cloud browser), 2 Dec 2026 | Passed |
-| Lighthouse (Performance, Accessibility, Best Practices, SEO) | Chrome DevTools, mobile, live site | 98 / 100 / 77 / 100 (`t10-lighthouse.png`). Best Practices lowered by the host's anti-bot redirect (`?i=1` → `?i=2`) — TODO: list failing audits |
+| Lighthouse (Performance, Accessibility, Best Practices, SEO) | Chrome DevTools, mobile, live site | 98 / 100 / 77 / 100 (`t10-lighthouse.png`). Best Practices lowered by the host's anti-bot redirect (`?i=1` → `?i=2`). Failing audits: "Does not use HTTPS — 1 insecure request" (fixed by the HTTP→HTTPS redirect, review R-03) and "Issues were logged in the Issues panel" (from the host's anti-bot page). CSP, HSTS, COOP, XFO and Trusted Types are unscored advice |
 | DNS resolves | `dig batya.page.gd` (Claude Code) | Passed: 185.27.134.175 |
 | HTTPS certificate valid | `openssl s_client`, `curl -v` (Claude Code) | Passed: *.page.gd, ZeroSSL, valid 19 Nov 2026 – 17 Feb 2027, verify ok |
 | Non-browser clients | `curl` (Claude Code) | Host returns an empty reply or InfinityFree's JavaScript anti-bot page (sets `__test` cookie); real browsers pass it. Not bypassed. |
@@ -53,13 +53,25 @@ Every acceptance criterion from `requirements.csv` is covered by at least one te
 
 | Field | Value |
 |---|---|
-| Tester | TODO (first name only or "a fellow student", with consent) |
-| Date, device, browser | TODO (e.g. 3 Dec 2026, iPhone 13, Safari) |
-| Tasks given | 1) Switch the site to your language. 2) Find which university and major I study. 3) Open one of my projects on GitHub. 4) Try to send me a message with a wrong email. 5) Use the site on your phone and tell me what was hard. |
-| Completed without help | TODO |
-| Observations / quotes | TODO |
-| Defects or suggestions | TODO |
-| What I changed | TODO (commit) |
+| Tester | Nursultan (first name only, with his consent) — had not seen the site before |
+| Date, device, browser | 2 Dec 2026, iPhone 17, Safari, on the live site https://batya.page.gd |
+| Method | Tester used his own phone; I read the tasks one by one, asked him to think aloud and did not help; I wrote notes after each task |
+
+| # | Task | Result | Observation |
+|---|---|---|---|
+| 1 | "Switch the site to the language most comfortable for you" | Completed without help | Found the switcher immediately and chose RU |
+| 2 | "Find which university and major I study and when I graduate" | Completed without help | Found the graduation year in about 1 second |
+| 3 | "Open the menu, go to my projects and open one on GitHub" | Completed without help | Menu and GitHub link worked |
+| 4 | "Try to send me a message with a wrong email, e.g. `abc`" | Completed without help | Understood the error message |
+| 5 | "Find what data this site stores about you" | Completed without help | Found the privacy section |
+
+**Summary:** 5 of 5 tasks completed without help. Tester's feedback: "everything is convenient and clear".
+
+**Suggestion:** "add a little more animation".
+
+**Decision:** not implemented for v1.0. The site already has subtle scroll and hover animations; the minimal Swiss style and accessibility (animations are switched off for `prefers-reduced-motion`) were deliberate choices, and adding effects close to the deadline would risk new defects. Recorded as a possible next improvement (e.g. a slightly stronger intro animation that still respects reduced motion).
+
+**Defects found:** none.
 
 ## Defects found and corrected
 
