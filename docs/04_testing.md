@@ -72,7 +72,7 @@ Every acceptance criterion from `requirements.csv` is covered by at least one te
 | D-05 | Desktop nav underlines clipped by the mobile-menu `overflow: hidden` | Claude Code screenshot at 1440 px | Clipping limited to < 1024 px | `97b0171` |
 | D-06 | `/favicon.ico` returned 404 on the live site (missing file, console error) | My check of the deployed site | Added `favicon.ico` | `9ed562a`, `d8f6075` |
 | D-07 | Privacy text said "no cookies", but the host may set a security cookie | My check of the deployed site | Wording corrected in kk/ru/en and docs | `a2cb181`, `e6fc549` |
-| D-08 | Mismatches between design docs and code (CSS size, breakpoints, setLanguage steps, button label) | Agent review of docs vs code | Docs corrected | TODO (docs commit) |
+| D-08 | Mismatches between design docs and code (CSS size, breakpoints, setLanguage steps, button label) | Agent review of docs vs code | Docs corrected | `1a7ec89`, `30b78f0` |
 
 ## Security and dependability review
 
