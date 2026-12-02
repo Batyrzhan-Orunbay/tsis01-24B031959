@@ -33,4 +33,7 @@ AI exchanges are recorded in `ai/exchange-01.md` … `ai/exchange-07.md` (planni
 
 - Read each finding in the referenced lines before deciding; for R-04 I measured the mailto length with the agent's Node check.
 - After the fixes: syntax checks pass, i18n keys are identical in all three languages (85 each), the inline Kazakh still matches `I18N.kk`, there is no `http://` in `src/`, and `src/` is 332 KB.
-- Browser re-tests on the live site after uploading: TODO (HTTP → HTTPS redirect, long-message error, empty-form announcement, Lighthouse again).
+- Browser re-tests on https://batya.page.gd after uploading the fixed files (2 Dec 2026, Claude in a cloud Chrome browser, reviewed by me):
+  - R-04: a long Russian message shows "Сообщение слишком длинное для почтового приложения…" under the field, status "Исправьте отмеченные поля.", and the mail app is not opened (`docs/evidence/r04-too-long-live.png`).
+  - R-02 / R-07: the GitHub link is announced as "github.com/Batyrzhan-Orunbay — профиль на GitHub…", and the form note starts with "Все поля обязательны." in RU.
+  - R-03: http://batya.page.gd/foo/bar ended on https://batya.page.gd/foo/bar with the custom 404 page; no redirect loop. TODO: my own check in Firefox/Chrome Network (first row 301) and Lighthouse re-run.
