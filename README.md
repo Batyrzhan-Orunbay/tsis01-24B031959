@@ -4,14 +4,15 @@
 
 - **Name:** Batyrzhan Orunbay ("Batya")
 - **Student ID:** 24B031959
-- **Group:** TODO
+- **Group:** Thursday 14:00–17:00
 - **University:** Kazakh-British Technical University (KBTU), School of Information Technology and Engineering — Information Systems, 3rd year
 
 ## Links
 
-- **Live site:** TODO (InfinityFree subdomain, `https://…`)
+- **Live site:** https://batya.page.gd (InfinityFree free subdomain, HTTPS)
 - **Repository:** https://github.com/Batyrzhan-Orunbay/tsis01-24B031959
-- **Release:** `v1.0` (TODO: tag after deployment)
+- **Release:** `v1.0` (the full commit SHA is given in the submission form)
+- **Submission files:** `submission/` (report, source links, AI evidence, demo, presentation)
 
 ## Scope
 
@@ -38,7 +39,7 @@ The local server does not read `.htaccess`, so unknown URLs show Python's own er
 **Rebuild the CSS** after changing classes in `src/**/*.html` or `tailwind/input.css` (Node.js required; Tailwind CSS v4 CLI):
 
 ```bash
-npm install            # once
+npm install   # once
 npx @tailwindcss/cli -i tailwind/input.css -o src/css/styles.css --minify
 # same as: npm run build:css   (npm run watch:css rebuilds on every save)
 ```
@@ -49,7 +50,7 @@ The compiled `src/css/styles.css` is committed, so `src/` can be uploaded as it 
 
 1. Create a free hosting account with a free subdomain and install the free SSL certificate for it (client area → SSL certificates), so the site works over `https://`.
 2. Open the File Manager (or connect with an FTP client) and go to `htdocs/`. Delete InfinityFree's default placeholder page if there is one.
-3. Upload the **contents** of `src/` (not the folder itself) into `htdocs/`: `index.html`, `404.html`, `.htaccess`, `css/`, `js/`, `assets/`. Check that the hidden file `.htaccess` was uploaded. Before uploading, remove macOS `.DS_Store` files so they are not published: `find src -name .DS_Store -delete`.
+3. Upload the **contents** of `src/` (not the folder itself) into `htdocs/`: `index.html`, `404.html`, `.htaccess`, `favicon.ico`, `css/`, `js/`, `assets/`. Check that the hidden file `.htaccess` was uploaded. Before uploading, remove macOS `.DS_Store` files so they are not published: `find src -name .DS_Store -delete`.
 4. Open the site over `https://`, switch KK / RU / EN, and open a non-existent URL (e.g. `/foo/bar`) to check the 404 page.
 
 Hosting credentials are never stored in this repository.
@@ -58,15 +59,14 @@ Hosting credentials are never stored in this repository.
 
 | Path | Contents | Deployed? |
 |---|---|---|
-| `src/` | The website exactly as uploaded to InfinityFree `htdocs/`: `index.html`, `404.html`, `.htaccess`, `css/styles.css` (compiled), `js/i18n.js` (all texts), `js/main.js` (behaviour), `assets/fonts/` (Inter + `OFL.txt`), `assets/img/me.jpg` | Yes |
+| `src/` | The website exactly as uploaded to InfinityFree `htdocs/`: `index.html`, `404.html`, `.htaccess`, `favicon.ico`, `css/styles.css` (compiled), `js/i18n.js` (all texts), `js/main.js` (behaviour), `assets/fonts/` (Inter + `OFL.txt`), `assets/img/me.jpg` | Yes |
 | `tailwind/input.css` | Tailwind source: design tokens, `@font-face`, component classes, motion rules | No |
 | `package.json`, `package-lock.json` | Build tooling (Tailwind CLI only); `node_modules/` is git-ignored | No |
 | `docs/` | Engineering documents: requirements, content & privacy, design, testing, AI review, deployment, reflection, checkpoints, diagrams, evidence | No |
-| `ai/` | Saved AI exchanges | No |
-| `submission.json`, `submission/` | Course submission data | No |
+| `ai/` | Saved AI exchanges `exchange-01.md` … `exchange-07.md` | No |
+| `submission.json`, `submission/` | Course submission data and the five submission files | No |
 | `LICENSES.md`, `licenses/` | Sources and licenses of reused assets | No |
 | `AGENTS.md` | Instructions for AI coding agents working in this repository | No |
-
 
 > This repository is public. Never commit passwords, tokens, test logins or private data.
 > Every hosting platform and public URL used in this project must work over HTTPS.

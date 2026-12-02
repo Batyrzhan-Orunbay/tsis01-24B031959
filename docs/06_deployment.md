@@ -8,9 +8,9 @@
 | Hosting | InfinityFree free plan, free subdomain on `page.gd` (nothing was bought) |
 | Repository | https://github.com/Batyrzhan-Orunbay/tsis01-24B031959 |
 | Release tag | `v1.0` |
-| Final commit (full SHA of `v1.0`) | TODO: `git rev-parse v1.0` |
+| Final commit | The commit tagged `v1.0`; its full 40-character SHA (`git rev-parse v1.0`) is given in the submission form, because a file cannot contain the SHA of the commit it is part of |
 | First launch | 2 December 2026 |
-| Last upload of the release | TODO: date of the last upload |
+| Last upload of the release | 2 December 2026 (review fixes: `index.html`, `.htaccess`, `js/main.js`, `js/i18n.js`) |
 | HTTPS certificate | `*.page.gd`, issued by ZeroSSL ECC DV SSL CA 2, valid 19 Nov 2026 – 17 Feb 2027 (managed by the host) |
 
 ## How the release was deployed
@@ -36,7 +36,7 @@ The first upload put the folder `src/` itself into `htdocs/`, so the site was on
 | Contact form: validation errors, mail app opens, too-long message blocked | PASS | `t07.png`, `t08-form-mailto.png`, `r04-too-long-live.png` |
 | Unknown URL `/foo/bar` shows the translated custom 404 page | PASS | `t13.png`, `t15-firefox-404.png` |
 | `/favicon.ico` returns 200 | PASS | `t12-network.png` |
-| `http://` redirects to `https://` (`.htaccess`, review finding R-03) | TODO: Network 301 screenshot | — |
+| `http://` redirects to `https://` (`.htaccess`, review finding R-03) | PASS — `http://batya.page.gd/foo/bar` ended on `https://` with the 404 page, no redirect loop (browser check); the 301 status line itself was not captured | `docs/05_ai_review.md` |
 | Lighthouse (mobile): Performance 98, Accessibility 100, Best Practices 77, SEO 100 | PASS (see limitations) | `t10-lighthouse.png` |
 | Firefox, Chrome, Safari (iPhone) | PASS | `t15-*.png` |
 

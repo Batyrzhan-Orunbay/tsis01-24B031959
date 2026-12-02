@@ -37,7 +37,7 @@ The machine-readable list is in [`requirements.csv`](requirements.csv); this fil
 
 | ID | Risk | Likelihood | Impact | Mitigation |
 |---|---|---|---|---|
-| R1 | AI-generated text contains false or exaggerated claims about me | Medium | High | Prompt forbids invented facts; I review every text; visible TODOs instead of guesses |
+| R1 | AI-generated text contains false or exaggerated claims about me | Medium | High | Prompt forbids invented facts; I review every text; visible placeholders instead of guesses (all resolved before release) |
 | R2 | Poor Kazakh/Russian machine translation | Medium | Medium | I review all translations myself; consistent terminology |
 | R3 | Oversharing personal data / photo metadata (GPS) | Medium | High | Privacy classification (doc 02); photo cropped and metadata stripped |
 | R4 | InfinityFree SSL or upload problems close to the deadline | Medium | High | Deploy one day early; test the public HTTPS URL |
@@ -65,10 +65,10 @@ Priority uses MoSCoW (Must / Should / Could).
 | 6 | Responsive mobile menu | FR-11, US-03, US-05 | Must | 2 | Done |
 | 7 | Contact form with validation (mailto) | FR-09, US-04 | Must | 2 | Done |
 | 8 | Scroll animations with reduced-motion support | US-09 | Could | 2 | Done |
-| 9 | Custom 404 page and `.htaccess` | FR-12, US-08 | Should | 2 | TODO |
-| 10 | README, AGENTS.md | NFR-07 | Must | 2 | TODO |
-| 11 | Deployment to InfinityFree over HTTPS | NFR-05 | Must | 3 | TODO |
-| 12 | Testing (≥12 tests, user test), AI code review fixes | all AC | Must | 3 | TODO |
+| 9 | Custom 404 page and `.htaccess` | FR-12, US-08 | Should | 2 | Done |
+| 10 | README, AGENTS.md | NFR-07 | Must | 2 | Done |
+| 11 | Deployment to InfinityFree over HTTPS | NFR-05 | Must | 3 | Done |
+| 12 | Testing (≥12 tests, user test), AI code review fixes | all AC | Must | 3 | Done |
 
 ## Iterations
 
@@ -90,4 +90,4 @@ Changes that came from my own review of AI output (teacher supervision checkpoin
 | 2 Dec | `http://` link in `OFL.txt` changed to `https://` | Rule: no `http://` in the deployed site |
 | 2 Dec | Kazakh "атаулар (mentions)" → "белгілеулер (mentions)" | Incorrect AI translation |
 | 2 Dec | Year of study corrected from 2nd to 3rd year (graduating 2028) | Wrong fact entered during development; found when I reviewed the page |
-| 2 Dec | Hackathon "TODO" removed; no names or results claimed | Avoid placeholders and unverifiable claims |
+| 2 Dec | Hackathon placeholder removed; no names or results claimed | Avoid placeholders and unverifiable claims |

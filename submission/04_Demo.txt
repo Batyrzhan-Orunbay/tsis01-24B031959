@@ -1,4 +1,9 @@
-URL: https://
+URL: https://batya.page.gd
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required (the site has no login)
 Known limitations:
+- InfinityFree shows a JavaScript anti-bot page to non-browser clients (curl, link checkers); real browsers pass it automatically.
+- A first-time visitor with JavaScript disabled sees the host's "requires JavaScript" message.
+- Lighthouse Best Practices 77 because of the host's anti-bot redirect.
+- The contact form opens the visitor's email app (mailto:); nothing is sent to a server.
+- No custom security headers (CSP, HSTS) on the free hosting plan.

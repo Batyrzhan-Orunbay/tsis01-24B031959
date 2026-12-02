@@ -20,12 +20,12 @@ All texts are stored once in `src/js/i18n.js` (keys for `kk`, `ru`, `en`); the K
 
 | Item | File | Source | Owner | License / permission |
 |---|---|---|---|---|
-| Personal photo | `src/assets/img/me.jpg` | My own photo; cropped to 800×1000, metadata (EXIF/GPS) removed | Me (photographer: TODO — me / a friend) | Published with my consent; photographer agreed: TODO |
+| Personal photo | `src/assets/img/me.jpg` | My own photo; cropped to 800×1000, metadata (EXIF/GPS) removed | Me (I took the photo myself) | Published with my consent |
 | Inter font (Regular, Bold) | `src/assets/fonts/*.woff2` | https://github.com/rsms/inter | The Inter Project Authors | SIL Open Font License 1.1 (`OFL.txt`) |
 | Tailwind CSS (compiled output) | `src/css/styles.css` | https://tailwindcss.com | Tailwind Labs | MIT |
 | Menu icon and arrows | inline SVG / text in `index.html` | Written for this site | Me | — |
 | Links to Wernher | link only | https://github.com/Batyrzhan-Orunbay/Wernher | Me | My public repository |
-| Link to PulseGym | link only | https://github.com/Syrym275/GymBookingSystem | Repository owner Syrym275 | Public repository; owner agreed to the link: TODO |
+| Link to PulseGym | link only | https://github.com/Syrym275/GymBookingSystem | Repository owner Syrym275 | Public repository; the owner agreed to the link |
 
 No other images, icons, certificates or third-party components are used.
 
@@ -50,7 +50,7 @@ No other images, icons, certificates or third-party components are used.
 | Hackathon names and results | Omitted (not verified, so not claimed) | — |
 | Hosting, GitHub and email passwords | Private — never written in any file | — |
 
-**Other people:** the site names no other person. The PulseGym link shows the repository owner's GitHub username; permission for this link: TODO (ask the owner, or remove the link). People in the background of the photo are not identifiable.
+**Other people:** the site names no other person. The PulseGym link shows the repository owner's GitHub username; I asked the owner and he agreed to the link. People in the background of the photo are not identifiable.
 
 ## Privacy and ethical risk assessment
 

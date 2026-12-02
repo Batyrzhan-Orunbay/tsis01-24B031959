@@ -1,17 +1,20 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B031959",
+  "full_name": "Batyrzhan Orunbay",
+  "group": "Thursday 14:00-17:00",
+  "site_url": "https://batya.page.gd",
+  "repo_url": "https://github.com/Batyrzhan-Orunbay/tsis01-24B031959",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "Claude Code (local repository, model Claude Opus 5.5)",
   "vibe_project_url": "",
-  "languages": [
-    "kk",
-    "ru",
-    "en"
-  ],
+  "languages": ["kk", "ru", "en"],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "InfinityFree shows a JavaScript anti-bot page to non-browser clients (curl, simple link checkers); real browsers pass it automatically",
+    "A first-time visitor with JavaScript disabled sees the host's 'requires JavaScript' message instead of the page",
+    "Lighthouse Best Practices is 77 because of the host's anti-bot redirect and logged issues",
+    "The contact form uses mailto: and depends on the visitor's email app; nothing is sent to a server",
+    "No custom security headers (CSP, HSTS) on the free hosting plan",
+    "No teacher supervision checkpoint took place before submission"
+  ]
 }

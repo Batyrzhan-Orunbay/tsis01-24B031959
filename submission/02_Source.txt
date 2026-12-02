@@ -1,2 +1,5 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/Batyrzhan-Orunbay/tsis01-24B031959
+Release tag: v1.0
+Website files: src/ (uploaded to InfinityFree htdocs/)
+Vibe coding platform: Claude Code (local repository, model Claude Opus 5.5) — no separate online project URL; all AI work is recorded in ai/exchange-01.md ... ai/exchange-07.md and in the commit history
+Live site: https://batya.page.gd

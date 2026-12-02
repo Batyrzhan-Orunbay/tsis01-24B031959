@@ -36,4 +36,4 @@ AI exchanges are recorded in `ai/exchange-01.md` … `ai/exchange-07.md` (planni
 - Browser re-tests on https://batya.page.gd after uploading the fixed files (2 Dec 2026, Claude in a cloud Chrome browser, reviewed by me):
   - R-04: a long Russian message shows "Сообщение слишком длинное для почтового приложения…" under the field, status "Исправьте отмеченные поля.", and the mail app is not opened (`docs/evidence/r04-too-long-live.png`).
   - R-02 / R-07: the GitHub link is announced as "github.com/Batyrzhan-Orunbay — профиль на GitHub…", and the form note starts with "Все поля обязательны." in RU.
-  - R-03: http://batya.page.gd/foo/bar ended on https://batya.page.gd/foo/bar with the custom 404 page; no redirect loop. TODO: my own check in Firefox/Chrome Network (first row 301) and Lighthouse re-run.
+  - R-03: http://batya.page.gd/foo/bar ended on https://batya.page.gd/foo/bar with the custom 404 page; no redirect loop. The 301 status line itself was not captured in a screenshot.
