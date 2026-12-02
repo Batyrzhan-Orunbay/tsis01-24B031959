@@ -230,6 +230,18 @@
     const form = document.getElementById("contact-form");
     if (!form) return;
     const status = document.getElementById("contact-form-status");
+    let announceTimer = 0;
+
+    /**
+     * Sets the status (aria-live) text so that it is announced every time, even if it is
+     * the same as before: clear the region first, then put the text back a moment later.
+     */
+    function announce(key) {
+      window.clearTimeout(announceTimer);
+      setMessage(status, "");
+      announceTimer = window.setTimeout(function () { setMessage(status, key); }, 100);
+    }
+
     const fields = Array.from(form.querySelectorAll("input, textarea"));
 
     // JS validates with translated messages; without JS the browser's own validation stays on.
@@ -246,7 +258,7 @@
       });
 
       if (firstInvalid) {
-        setMessage(status, "form.status.errors");
+        announce("form.status.errors");
         firstInvalid.focus();
         return;
       }
@@ -258,12 +270,12 @@
       if (mailto.length > MAX_MAILTO_LENGTH) {
         const messageField = form.elements.namedItem("message");
         showFieldError(messageField, "form.error.tooLong");
-        setMessage(status, "form.status.errors");
+        announce("form.status.errors");
         messageField.focus();
         return;
       }
 
-      setMessage(status, "form.status.success");
+      announce("form.status.success");
       window.location.href = mailto;
     });
 
