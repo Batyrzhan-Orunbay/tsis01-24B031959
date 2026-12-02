@@ -73,7 +73,7 @@ const I18N = {
     "contact.githubLink": "github.com/Batyrzhan-Orunbay — GitHub профилі (жаңа қойындыда ашылады)",
 
     "form.title": "Хабарлама жазу",
-    "form.note": "Форма ештеңені сақтамайды және серверге жібермейді: ол тек сіздің пошта қолданбаңызды толтырылған хатпен ашады.",
+    "form.note": "Барлық өрістер міндетті. Форма ештеңені сақтамайды және серверге жібермейді: ол тек сіздің пошта қолданбаңызды толтырылған хатпен ашады.",
     "form.name": "Атыңыз",
     "form.email": "Электрондық поштаңыз",
     "form.message": "Хабарлама",
@@ -173,7 +173,7 @@ const I18N = {
     "contact.githubLink": "github.com/Batyrzhan-Orunbay — профиль на GitHub (откроется в новой вкладке)",
 
     "form.title": "Написать сообщение",
-    "form.note": "Форма ничего не сохраняет и не отправляет на сервер: она только открывает ваше почтовое приложение с заполненным письмом.",
+    "form.note": "Все поля обязательны. Форма ничего не сохраняет и не отправляет на сервер: она только открывает ваше почтовое приложение с заполненным письмом.",
     "form.name": "Ваше имя",
     "form.email": "Ваш email",
     "form.message": "Сообщение",
@@ -273,7 +273,7 @@ const I18N = {
     "contact.githubLink": "github.com/Batyrzhan-Orunbay — GitHub profile (opens in a new tab)",
 
     "form.title": "Send a message",
-    "form.note": "The form stores nothing and sends nothing to a server: it only opens your own email app with the message filled in.",
+    "form.note": "All fields are required. The form stores nothing and sends nothing to a server: it only opens your own email app with the message filled in.",
     "form.name": "Your name",
     "form.email": "Your email",
     "form.message": "Message",
