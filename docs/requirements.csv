@@ -8,13 +8,13 @@ FR-06,FR,,"Activities section lists hobbies, achievements and extracurricular ac
 FR-07,FR,,"Projects section shows each project with description, tech stack and a GitHub link; my role is stated for team projects",high,1
 FR-08,FR,,"Plans section describes my future career and business plans",medium,1
 FR-09,FR,,"Contact section shows email and GitHub and a form (name, email, message) with client-side validation that opens the visitor's mail app",high,2
-FR-10,FR,,"Privacy section states what is published and that no cookies, analytics or stored form data are used",high,1
+FR-10,FR,,"Privacy section states what is published, that the site itself sets no cookies (the host may set a technical security cookie) and that no analytics or stored form data are used",high,1
 FR-11,FR,,"Navigation links reach every section; below 1024 px the links are in a toggleable mobile menu",high,2
 FR-12,FR,,"A translated custom 404 page links back to the home page",low,2
 NFR-01,NFR,,"Responsive: no horizontal scrolling at 375 px; layout checked at 375, 768 and 1440 px",high,2
 NFR-02,NFR,,"Usability: every section is reachable in at most 2 clicks and the language buttons are always visible in the header",high,2
 NFR-03,NFR,,"Accessibility (WCAG 2.1 AA): text contrast at least 4.5:1, keyboard operable, visible focus, skip link, alt text, one h1, prefers-reduced-motion respected",high,2
-NFR-04,NFR,,"Privacy: no phone number, home address, grades, documents or photo metadata; no cookies, analytics or trackers",high,1
+NFR-04,NFR,,"Privacy: no phone number, home address, grades, documents or photo metadata; the site itself sets no cookies (the host may set a technical security cookie); no analytics or trackers",high,1
 NFR-05,NFR,,"Security: HTTPS only, no http:// assets, no secrets in the repository, no innerHTML with user input, external links use rel=noopener noreferrer",high,2
 NFR-06,NFR,,"Performance: total page weight under 500 KB, minified CSS, self-hosted fonts, no third-party requests",medium,2
 NFR-07,NFR,,"Maintainability: all texts in one i18n file, design tokens in tailwind/input.css, README.md and AGENTS.md describe commands and conventions",medium,1
@@ -36,7 +36,7 @@ AC-09,AC,US-05,"Given any language, When I inspect images, Then every image has 
 US-06,US,FR-07,"As a teacher or recruiter I want to see real projects so that I can check the student's skills",high,1
 AC-10,AC,US-06,"Given the projects section, When I click a GitHub link, Then the repository opens in a new tab and my role on the team project (PulseGym) is stated",high,1
 US-07,US,FR-10,"As a privacy-conscious visitor I want to know what the site collects so that I can trust it",medium,1
-AC-11,AC,US-07,"Given the deployed site, When I read the privacy section and watch the Network tab, Then it states no cookies or tracking and only same-origin requests are made",medium,2
+AC-11,AC,US-07,"Given the deployed site, When I read the privacy section and watch the Network tab, Then it states that the site itself sets no cookies (the host may set a technical security cookie) and no tracking, and only same-origin requests are made",medium,2
 US-08,US,FR-12,"As a visitor who followed a wrong link I want a helpful error page so that I can return to the site",low,2
 AC-12,AC,US-08,"Given a non-existent URL on the site, When I open it, Then a translated 404 page with a link to the home page is shown",low,2
 US-09,US,FR-01,"As a visitor sensitive to motion I want animations to be turned off so that the site is comfortable for me",medium,2

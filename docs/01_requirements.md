@@ -23,7 +23,7 @@ The machine-readable list is in [`requirements.csv`](requirements.csv); this fil
 
 **In scope:** one-page personal website (`src/index.html`) with 8 sections — intro, education, subjects, activities, projects, plans, contact, privacy; a custom 404 page; three languages (kk, ru, en); responsive layout; mailto contact form with client-side validation; deployment to an InfinityFree free subdomain over HTTPS.
 
-**Out of scope / exclusions:** login and authentication, database, PHP or any server code, cookies, analytics, external form services, blog or CMS, a paid domain or hosting, grades, documents, phone number, home address, details of my business.
+**Out of scope / exclusions:** login and authentication, database, PHP or any server code, cookies set by the site itself (the host may set a technical security cookie), analytics, external form services, blog or CMS, a paid domain or hosting, grades, documents, phone number, home address, details of my business.
 
 ## Constraints
 

@@ -21,8 +21,8 @@ A static, one-page personal website in **Kazakh (default), Russian and English**
 - **Languages:** KK / RU / EN buttons in the header of every page; the choice is saved in `localStorage` and can be set with `?lang=kk|ru|en`. All texts live in `src/js/i18n.js`; the Kazakh text is also in the HTML, so the page is readable without JavaScript.
 - **Contact:** email and GitHub links, and a form with client-side validation that opens the visitor's own mail app (`mailto:`). Nothing is sent to a server or stored.
 - **Design:** Swiss / editorial style — 12-column grid, Inter font (self-hosted), one red accent, light and dark mode, subtle animations that are switched off under `prefers-reduced-motion`.
-- **Quality:** responsive from 375 px, WCAG 2.1 AA (contrast, keyboard, focus, skip link, landmarks), HTTPS-only links, no cookies, no analytics, no third-party requests.
-- **Out of scope:** login/authentication, database, PHP or other server code, cookies, analytics, external form services.
+- **Quality:** responsive from 375 px, WCAG 2.1 AA (contrast, keyboard, focus, skip link, landmarks), HTTPS-only links; the site itself sets no cookies (the host may set a technical security cookie); no analytics, no third-party requests.
+- **Out of scope:** login/authentication, database, PHP or other server code, cookies set by the site itself (the host may set a technical security cookie), analytics, external form services.
 
 ## How to run
 
