@@ -49,7 +49,7 @@ The compiled `src/css/styles.css` is committed, so `src/` can be uploaded as it 
 
 1. Create a free hosting account with a free subdomain and install the free SSL certificate for it (client area → SSL certificates), so the site works over `https://`.
 2. Open the File Manager (or connect with an FTP client) and go to `htdocs/`. Delete InfinityFree's default placeholder page if there is one.
-3. Upload the **contents** of `src/` (not the folder itself) into `htdocs/`: `index.html`, `404.html`, `.htaccess`, `css/`, `js/`, `assets/`. Check that the hidden file `.htaccess` was uploaded.
+3. Upload the **contents** of `src/` (not the folder itself) into `htdocs/`: `index.html`, `404.html`, `.htaccess`, `css/`, `js/`, `assets/`. Check that the hidden file `.htaccess` was uploaded. Before uploading, remove macOS `.DS_Store` files so they are not published: `find src -name .DS_Store -delete`.
 4. Open the site over `https://`, switch KK / RU / EN, and open a non-existent URL (e.g. `/foo/bar`) to check the 404 page.
 
 Hosting credentials are never stored in this repository.
