@@ -15,10 +15,11 @@
 
   <header class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-8 px-5 py-5 md:px-10">
     <a href="#top" class="text-lg font-bold tracking-tight" data-i18n-attr="aria-label:brand.label" aria-label="Batya — беттің басына">Batya</a>
+    <!-- role="list": Safari/VoiceOver drops list semantics from lists without bullets (Tailwind preflight). -->
     <!-- Below lg the nav collapses behind the menu button (only when JS runs; see .site-nav in tailwind/input.css). -->
     <nav id="site-nav" class="site-nav order-last w-full lg:order-none lg:w-auto" aria-label="Негізгі мәзір" data-i18n-attr="aria-label:nav.label">
       <div class="site-nav-inner">
-        <ul class="flex flex-col pt-3 text-xs lg:pt-0 uppercase tracking-label lg:flex-row lg:flex-wrap lg:gap-x-5 lg:gap-y-2">
+        <ul role="list" class="flex flex-col pt-3 text-xs lg:pt-0 uppercase tracking-label lg:flex-row lg:flex-wrap lg:gap-x-5 lg:gap-y-2">
           <li class="py-2 lg:py-0"><a href="#education" class="link" data-i18n="nav.education">Білімі</a></li>
           <li class="py-2 lg:py-0"><a href="#subjects" class="link" data-i18n="nav.subjects">Пәндер</a></li>
           <li class="py-2 lg:py-0"><a href="#activities" class="link" data-i18n="nav.activities">Хобби</a></li>
@@ -86,7 +87,7 @@
 
     <section id="subjects" data-section="subjects" aria-labelledby="subjects-title" class="section">
       <h2 id="subjects-title" class="section-title"><span class="section-number">02 —</span> <span data-i18n="subjects.title">Аяқталған пәндер</span></h2>
-      <ul class="section-body divide-y divide-line">
+      <ul role="list" class="section-body divide-y divide-line">
         <li class="row">
           <h3 class="row-label text-xl font-bold leading-snug" data-i18n="subjects.pp.title">Бағдарламалау негіздері I және II</h3>
           <p class="row-value text-muted" data-i18n="subjects.pp.text">C++ тілінде есептер шығару және Python мен Pygame арқылы ойындар жасау.</p>
@@ -111,13 +112,13 @@
       <div class="section-body divide-y divide-line">
         <div class="row">
           <h3 class="label row-label" data-i18n="activities.hobbiesTitle">Хобби</h3>
-          <ul class="row-value space-y-2">
+          <ul role="list" class="row-value space-y-2">
             <li data-i18n="activities.cooking">Тамақ әзірлеу.</li>
           </ul>
         </div>
         <div class="row">
           <h3 class="label row-label" data-i18n="activities.achievementsTitle">Жетістіктер және сыныптан тыс іс-әрекет</h3>
-          <ul class="row-value space-y-2">
+          <ul role="list" class="row-value space-y-2">
             <li data-i18n="activities.ftc">Мектептің робототехника командасы — FIRST Tech Challenge (FTC) жарыстарына қатысу.</li>
             <li data-i18n="activities.hackathons">Университеттегі хакатондарға қатысу.</li>
           </ul>
@@ -131,7 +132,7 @@
         <article aria-labelledby="wernher-title" class="py-8 first:pt-0">
           <h3 id="wernher-title" class="text-3xl font-bold tracking-tight">Wernher</h3>
           <p class="mt-4 max-w-prose leading-relaxed text-muted" data-i18n="projects.wernher.text">KBTU студенттеріне арналған әлеуметтік желі: қауымдастықтар («branches»), хэштегтер, белгілеулер (mentions) және суреттері бар жазбалар, тармақталған пікірлер, дауыс беру, жазылу, бетбелгілер және жеке хабарламалар.</p>
-          <ul class="mt-5 flex flex-wrap gap-2" aria-label="Технологиялар" data-i18n-attr="aria-label:projects.stack">
+          <ul role="list" class="mt-5 flex flex-wrap gap-2" aria-label="Технологиялар" data-i18n-attr="aria-label:projects.stack">
             <li class="tag">Django 5</li>
             <li class="tag">Django REST Framework</li>
             <li class="tag">Angular</li>
@@ -146,7 +147,7 @@
           <h3 id="pulsegym-title" class="text-3xl font-bold tracking-tight">PulseGym <span class="text-base font-normal text-muted">(GymBookingSystem)</span></h3>
           <p class="mt-4 max-w-prose leading-relaxed text-muted" data-i18n="projects.pulsegym.text">Спорт залына жазылу жүйесі: мүшелер жеке жаттығуға жазылады немесе залдарды жалға алып, төлем жасайды; әкімші панелінде жаттықтырушылар, залдар, брондаулар, төлемдер, есептер және аудит журналы.</p>
           <p class="label mt-4" data-i18n="projects.pulsegym.role">Менің рөлім: бірлескен әзірлеуші (contributor), репозиторийдің иесі емеспін.</p>
-          <ul class="mt-5 flex flex-wrap gap-2" aria-label="Технологиялар" data-i18n-attr="aria-label:projects.stack">
+          <ul role="list" class="mt-5 flex flex-wrap gap-2" aria-label="Технологиялар" data-i18n-attr="aria-label:projects.stack">
             <li class="tag">FastAPI</li>
             <li class="tag">React + Vite</li>
             <li class="tag">PostgreSQL (Azure)</li>
