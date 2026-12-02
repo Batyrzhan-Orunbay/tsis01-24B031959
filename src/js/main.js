@@ -232,6 +232,9 @@
     const status = document.getElementById("contact-form-status");
     const fields = Array.from(form.querySelectorAll("input, textarea"));
 
+    // JS validates with translated messages; without JS the browser's own validation stays on.
+    form.noValidate = true;
+
     form.addEventListener("submit", function (event) {
       event.preventDefault(); // never let the browser submit the form itself
 

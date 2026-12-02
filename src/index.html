@@ -181,8 +181,9 @@
         </dl>
 
         <!-- Nothing is sent to a server: main.js validates and opens a mailto: link.
-             Without JS the browser falls back to the mailto: action itself. -->
-        <form id="contact-form" class="mt-16 max-w-prose" action="mailto:batyrzhan0607@gmail.com" method="post" enctype="text/plain" novalidate aria-labelledby="contact-form-title">
+             Without JS the browser checks required/type=email itself, then falls back to the mailto: action.
+             novalidate is set by main.js, so only its translated messages are shown when JS runs. -->
+        <form id="contact-form" class="mt-16 max-w-prose" action="mailto:batyrzhan0607@gmail.com" method="post" enctype="text/plain" aria-labelledby="contact-form-title">
           <h3 id="contact-form-title" class="text-2xl font-bold tracking-tight" data-i18n="form.title">Хабарлама жазу</h3>
           <p class="mt-3 text-muted" data-i18n="form.note">Форма ештеңені сақтамайды және серверге жібермейді: ол тек сіздің пошта қолданбаңызды толтырылған хатпен ашады.</p>
 
