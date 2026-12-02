@@ -11,18 +11,18 @@ Every acceptance criterion from `requirements.csv` is covered by at least one te
 | AC-01 | US-01 | T-01, T-02 | PASS |
 | AC-02 | US-01 | T-03 | PASS |
 | AC-03 | US-02 | T-04 | PASS |
-| AC-04 | US-03 | T-05 | TODO |
+| AC-04 | US-03 | T-05 | PASS |
 | AC-05 | US-03 | T-06 | PASS |
 | AC-06 | US-04 | T-07 | PASS |
-| AC-07 | US-04 | T-08 | TODO |
+| AC-07 | US-04 | T-08 | PASS |
 | AC-08 | US-05 | T-09 | PASS |
-| AC-09 | US-05 | T-10 | TODO |
+| AC-09 | US-05 | T-10 | PASS |
 | AC-10 | US-06 | T-11 | PASS |
-| AC-11 | US-07 | T-12 | TODO |
+| AC-11 | US-07 | T-12 | PASS |
 | AC-12 | US-08 | T-13 | PASS |
 | AC-13 | US-09 | T-14 | TODO |
-| — (NFR-08) | — | T-15, T-18 | TODO |
-| — (NFR-05) | — | T-16 | TODO |
+| — (NFR-08) | — | T-15, T-18 | PASS |
+| — (NFR-05) | — | T-16 | PASS |
 | — (deployment) | — | T-17 | PASS |
 
 ## Automated checks
@@ -37,14 +37,17 @@ Every acceptance criterion from `requirements.csv` is covered by at least one te
 | Text and UI contrast | WCAG formula (Node) | Accent 4.51:1 light, 6.14:1 dark; muted text 7.10:1; body 17.46:1 |
 | Layout at 375 / 768 / 1440 px | Headless Firefox screenshots (`docs/evidence/style-*.png`) | No horizontal overflow |
 | Live site: language switch, 404 page, favicon, privacy text | Automated browser check by Claude (claude.ai cloud browser), 2 Dec 2026 | Passed |
-| Lighthouse (Performance, Accessibility, Best Practices, SEO) | Chrome DevTools on the live site | TODO: scores + screenshot `t10-lighthouse.png` |
+| Lighthouse (Performance, Accessibility, Best Practices, SEO) | Chrome DevTools, mobile, live site | 98 / 100 / 77 / 100 (`t10-lighthouse.png`). Best Practices lowered by the host's anti-bot redirect (`?i=1` → `?i=2`) — TODO: list failing audits |
+| DNS resolves | `dig batya.page.gd` (Claude Code) | Passed: 185.27.134.175 |
+| HTTPS certificate valid | `openssl s_client`, `curl -v` (Claude Code) | Passed: *.page.gd, ZeroSSL, valid 19 Nov 2026 – 17 Feb 2027, verify ok |
+| Non-browser clients | `curl` (Claude Code) | Host returns an empty reply or InfinityFree's JavaScript anti-bot page (sets `__test` cookie); real browsers pass it. Not bypassed. |
 
 ## Manual tests
 
 18 tests (T-01 … T-18) were run on the deployed site. Each row in `tests.csv` says who ran it:
 
 - **11 tests run by an AI agent** (Claude in a cloud Chrome browser at 1440 px and 600 px, 2 Dec 2026): T-01, T-02, T-03, T-04, T-06, T-07, T-09, T-11, T-13, T-16 (partly), T-17. I reviewed every screenshot.
-- **Tests run by me** in my own browsers and on my phone: T-05 (375 px), T-08 (mail app), T-10 (Lighthouse), T-12 (Network tab), T-14 (reduced motion), T-15 (Safari, Firefox, phone), T-16 (padlock), T-18 (JavaScript disabled). TODO: date.
+- **Tests run by me** in my own browsers and on my phone: T-05 (375 px), T-08 (mail app), T-10 (Lighthouse), T-12 (Network tab), T-14 (reduced motion), T-15 (Safari, Firefox, phone), T-16 (padlock), T-18 (JavaScript disabled), all on 2 Dec 2026. T-14: TODO.
 
 ## User test with another person
 
