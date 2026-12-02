@@ -20,7 +20,7 @@ Every acceptance criterion from `requirements.csv` is covered by at least one te
 | AC-10 | US-06 | T-11 | PASS |
 | AC-11 | US-07 | T-12 | PASS |
 | AC-12 | US-08 | T-13 | PASS |
-| AC-13 | US-09 | T-14 | TODO |
+| AC-13 | US-09 | T-14 | PASS |
 | — (NFR-08) | — | T-15, T-18 | PASS |
 | — (NFR-05) | — | T-16 | PASS |
 | — (deployment) | — | T-17 | PASS |
@@ -47,7 +47,7 @@ Every acceptance criterion from `requirements.csv` is covered by at least one te
 18 tests (T-01 … T-18) were run on the deployed site. Each row in `tests.csv` says who ran it:
 
 - **11 tests run by an AI agent** (Claude in a cloud Chrome browser at 1440 px and 600 px, 2 Dec 2026): T-01, T-02, T-03, T-04, T-06, T-07, T-09, T-11, T-13, T-16 (partly), T-17. I reviewed every screenshot.
-- **Tests run by me** in my own browsers and on my phone: T-05 (375 px), T-08 (mail app), T-10 (Lighthouse), T-12 (Network tab), T-14 (reduced motion), T-15 (Safari, Firefox, phone), T-16 (padlock), T-18 (JavaScript disabled), all on 2 Dec 2026. T-14: TODO.
+- **Tests run by me** in my own browsers and on my phone: T-05 (375 px), T-08 (mail app), T-10 (Lighthouse), T-12 (Network tab), T-14 (reduced motion), T-15 (Safari, Firefox, phone), T-16 (padlock), T-18 (JavaScript disabled), all on 2 Dec 2026.
 
 ## User test with another person
 
