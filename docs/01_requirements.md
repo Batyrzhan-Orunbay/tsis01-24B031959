@@ -89,5 +89,5 @@ Changes that came from my own review of AI output (teacher supervision checkpoin
 | 2 Dec | Replaced an unverified font file with official Inter (OFL 1.1) with Kazakh glyphs | Kazakh letters must render; every asset needs a known source and license |
 | 2 Dec | `http://` link in `OFL.txt` changed to `https://` | Rule: no `http://` in the deployed site |
 | 2 Dec | Kazakh "атаулар (mentions)" → "белгілеулер (mentions)" | Incorrect AI translation |
-| 2 Dec | Year of study corrected from 2nd to 3rd year (graduating 2027) | Wrong fact entered during development; found when I reviewed the page |
+| 2 Dec | Year of study corrected from 2nd to 3rd year (graduating 2028) | Wrong fact entered during development; found when I reviewed the page |
 | 2 Dec | Hackathon "TODO" removed; no names or results claimed | Avoid placeholders and unverifiable claims |
