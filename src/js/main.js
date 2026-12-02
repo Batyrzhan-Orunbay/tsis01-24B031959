@@ -11,6 +11,9 @@
 
   let currentLang = DEFAULT_LANG;
 
+  // Live media query: reflects the user's OS "reduce motion" setting.
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
   /* ---------- Language ---------- */
 
   /** Returns the text for a key, falling back to Kazakh if a translation is missing. */
@@ -76,11 +79,24 @@
     window.history.replaceState(null, "", url);
   }
 
+  /**
+   * Short fade after a language switch. The text is already replaced (so lang,
+   * aria-pressed and texts change instantly); the page just fades back in from 30%.
+   */
+  function playLanguageFade() {
+    if (reducedMotion.matches) return;
+    const root = document.documentElement;
+    root.classList.add("lang-switching");
+    void root.offsetWidth; // force the browser to apply the 30% state before removing it
+    root.classList.remove("lang-switching");
+  }
+
   function setLanguage(lang) {
     if (!LANGS.includes(lang) || lang === currentLang) return;
     applyLanguage(lang);
     saveLang(lang);
     updateUrl(lang);
+    playLanguageFade();
   }
 
   function initLanguageSwitcher() {
@@ -130,6 +146,30 @@
         setOpen(false);
         button.focus();
       }
+    });
+  }
+
+  /* ---------- Scroll reveal ---------- */
+
+  /**
+   * Sections below the intro fade/slide in when they enter the viewport.
+   * The hiding class is added here (not in HTML), so without JS, without
+   * IntersectionObserver or with reduced motion everything is simply visible.
+   */
+  function initScrollReveal() {
+    if (reducedMotion.matches || !("IntersectionObserver" in window)) return;
+
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target); // reveal once, never hide again
+      });
+    }, { rootMargin: "0px 0px -10% 0px" });
+
+    document.querySelectorAll('[data-section]:not([data-section="intro"])').forEach(function (section) {
+      section.classList.add("reveal");
+      observer.observe(section);
     });
   }
 
@@ -245,4 +285,5 @@
   initLanguageSwitcher();
   initMobileMenu();
   initContactForm();
+  initScrollReveal();
 })();

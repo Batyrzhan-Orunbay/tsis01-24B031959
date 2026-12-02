@@ -176,14 +176,26 @@
     letter-spacing: var(--tracking-label);
   }
 
-  /* Text link: thin underline always visible (not colour alone), accent colour on hover. */
+  /* Text link: a thin underline is always visible (links are not marked by colour alone).
+     On hover an accent underline grows from left to right over it.
+     Two background layers: [accent line, width 0 -> 100%] on top of [current-colour line, 100%]. */
   .link {
-    text-decoration-line: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 0.25em;
+    background-image:
+      linear-gradient(var(--color-accent), var(--color-accent)),
+      linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px, 100% 1px;
+    background-position: 0 100%, 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 300ms ease, color 300ms ease;
 
     &:hover {
+      background-size: 100% 1px, 100% 1px;
       color: var(--color-accent);
+    }
+
+    /* Windows high-contrast mode drops background images: fall back to a real underline. */
+    @media (forced-colors: active) {
+      text-decoration-line: underline;
     }
   }
 
@@ -250,13 +262,6 @@
     transform: translateY(-3px) rotate(-45deg);
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    .site-nav,
-    .menu-icon path {
-      transition: none !important;
-    }
-  }
-
   /* Form fields: bottom border only. The border uses "muted" (7.1:1), because
      an input's boundary needs >= 3:1 (WCAG 1.4.11); the hairline colour would fail. */
   .field-input {
@@ -318,5 +323,56 @@
       border-color: var(--color-ink);
       color: var(--color-paper);
     }
+  }
+}
+
+/* ---------- Motion ---------- */
+
+/* Scroll reveal. main.js adds .reveal only when JS runs and motion is allowed,
+   so content is never hidden by CSS alone. */
+.reveal {
+  opacity: 0;
+  transform: translateY(1.5rem);
+  transition: opacity 450ms ease, transform 450ms ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Language switch: the new text is already in place; the page fades back in from 30%. */
+body {
+  transition: opacity 250ms ease;
+}
+
+.lang-switching body {
+  opacity: 0.3;
+  transition: none;
+}
+
+/* Smooth jumps to sections from the nav. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Reduced motion: switch off every transition and animation (reveal, links, menu, language fade). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* Printing: never print hidden sections. */
+@media print {
+  .reveal {
+    opacity: 1;
+    transform: none;
   }
 }
